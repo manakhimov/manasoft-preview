@@ -9,7 +9,7 @@
       eyebrow: 'Официальный 1С:Франчайзи • СПб, Псков и вся РФ',
       title: 'Автоматизируем учёт, склад и продажи на базе 1С и Битрикс24',
       subtitle:
-        'Внедряем и дорабатываем 1С, запускаем адресный склад с ТСД и маркировкой, связываем CRM и сайт с учётной системой. Старт работ от 5 дней с прозрачной сметой и поддержкой по договору SLA.',
+        'Внедряем и дорабатываем 1С как ядро бизнеса, запускаем склад с ТСД и маркировкой, подключаем Битрикс24 для аналитики и кассовое оборудование по 54-ФЗ. Старт работ от 5 дней с поддержкой по договору SLA.',
       cta: 'Рассчитать стоимость за 1 мин',
       node: '1c',
     },
@@ -20,7 +20,7 @@
       eyebrow: 'Яндекс Директ: 1С:Предприятие • Аудит базы за 30 минут',
       title: 'Внедрение, доработка и сопровождение 1С по договору SLA',
       subtitle:
-        'УТ 11, УНФ, БП 3.0, ЗУП и ERP без поломки типовых обновлений. Наводим порядок в учёте, настраиваем обмены с сайтом и банками по единой ставке 3 500 ₽/час.',
+        'УТ 11, УНФ, БП 3.0, ЗУП и ERP без поломки типовых обновлений. Наводим порядок в учёте, настраиваем обмены с Битрикс24, кассами и банками по единой ставке 3 500 ₽/час.',
       cta: 'Рассчитать бюджет 1С',
       node: '1c',
     },
@@ -879,6 +879,25 @@
     revealTargets.forEach((el) => {
       el.classList.add('reveal-item');
       io.observe(el);
+    });
+  }
+
+  // Hero SaaS UI Showcase tabs
+  const uiTabs = document.querySelectorAll('[data-ui-tab]');
+  const uiPanels = document.querySelectorAll('[data-ui-panel]');
+  if (uiTabs.length > 0 && uiPanels.length > 0) {
+    uiTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.uiTab;
+        uiTabs.forEach((t) => {
+          const isMatch = t.dataset.uiTab === target;
+          t.classList.toggle('is-active', isMatch);
+          t.setAttribute('aria-selected', String(isMatch));
+        });
+        uiPanels.forEach((panel) => {
+          panel.classList.toggle('is-active', panel.dataset.uiPanel === target);
+        });
+      });
     });
   }
 

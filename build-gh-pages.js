@@ -37,7 +37,7 @@ fs.mkdirSync(DOCS, { recursive: true });
 fs.writeFileSync(path.join(DOCS, '.nojekyll'), '', 'utf8');
 
 // 2. Copy static assets
-for (const file of ['styles.css', 'concepts.css', 'modernize.css', 'app.js']) {
+for (const file of ['styles.css', 'concepts.css', 'clean.css', 'modernize.css', 'app.js']) {
   copyRecursive(path.join(ROOT, file), path.join(DOCS, file));
 }
 copyRecursive(path.join(ROOT, 'assets'), path.join(DOCS, 'assets'));
