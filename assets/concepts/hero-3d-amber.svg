@@ -1,62 +1,76 @@
-<svg viewBox="0 0 680 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D Графит и Янтарь 1С иллюстрация автоматизации">
+<svg viewBox="0 0 680 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1С в центре: подключение Битрикс24 для аналитики, кассового оборудования и работы с ТСД">
   <defs>
-    <radialGradient id="amberGlow" cx="50%" cy="48%" r="52%">
+    <radialGradient id="cGlow" cx="50%" cy="46%" r="52%">
       <stop offset="0%" stop-color="#FFB800" stop-opacity="0.34"/>
-      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#121316" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="goldTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FDE047"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
+    <linearGradient id="cGoldTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#FFB800"/>
     </linearGradient>
-    <linearGradient id="goldSide" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#D97706"/>
-      <stop offset="100%" stop-color="#78350F"/>
-    </linearGradient>
-    <filter id="goldShadow" x="-20%" y="-20%" width="140%" height="150%">
-      <feGaussianBlur stdDeviation="10" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="cShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
   </defs>
 
-  <rect width="680" height="480" rx="24" fill="#121316"/>
-  <ellipse cx="340" cy="240" rx="280" ry="200" fill="url(#amberGlow)"/>
+  <rect width="680" height="440" rx="24" fill="#121316"/>
+  <ellipse cx="340" cy="210" rx="290" ry="185" fill="url(#cGlow)"/>
 
-  <!-- Architectural Graphite Isometric Grid Base -->
-  <path d="M340 112 L568 230 L340 348 L112 230 Z" fill="#1B1D22" stroke="#2D3039" stroke-width="1.5"/>
-  <path d="M112 230 L340 348 V372 L112 254 Z" fill="#0E0F12"/>
-  <path d="M568 230 L340 348 V372 L568 254 Z" fill="#16181D"/>
+  <!-- Hub-and-Spoke Connection Lines from Central 1C Core -->
+  <path d="M244 176 L154 114" stroke="#FFB800" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M436 176 L526 114" stroke="#3B82F6" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M244 252 L172 326" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <path d="M436 252 L508 326" stroke="#10B981" stroke-width="2.5" stroke-dasharray="6 5"/>
 
-  <!-- Amber Data Stream -->
-  <path d="M204 230 L340 160 L476 230 L340 300 Z" stroke="#FFB800" stroke-width="1.6" stroke-opacity="0.55" stroke-dasharray="6 5"/>
-
-  <!-- Center Signature Amber-Gold Isometric Cube (1C Heritage) -->
-  <g filter="url(#goldShadow)">
-    <path d="M340 108 L428 154 L340 200 L252 154 Z" fill="url(#goldTop)" stroke="#FEF08A" stroke-width="1.2"/>
-    <path d="M252 154 L340 200 V290 L252 244 Z" fill="url(#goldSide)" stroke="#F59E0B" stroke-width="1"/>
-    <path d="M428 154 L340 200 V290 L428 244 Z" fill="#B45309" stroke="#FFB800" stroke-width="1"/>
+  <!-- Top-Left Badge: Ядро автоматизации -->
+  <g filter="url(#cShadow)">
+    <rect x="28" y="34" width="214" height="86" rx="16" fill="#1B1D22" stroke="#3F3F46" stroke-width="1.5"/>
+    <rect x="44" y="50" width="38" height="24" rx="7" fill="#FFB800"/>
+    <text x="63" y="66" text-anchor="middle" fill="#121316" font-family="Manrope, sans-serif" font-size="11" font-weight="800">УЧЁТ</text>
+    <text x="92" y="66" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="13.5" font-weight="800">Внедрение 1С</text>
+    <text x="44" y="92" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="11.5">УТ 11 • УНФ • БП 3.0 • Розница</text>
+    <text x="44" y="108" fill="#FDE047" font-family="JetBrains Mono, monospace" font-size="10">единая база компании</text>
   </g>
 
-  <!-- Matte Charcoal Hardware Module Left -->
-  <g>
-    <rect x="66" y="132" width="166" height="128" rx="16" fill="#1B1D22" stroke="#3F3F46" stroke-width="1.5"/>
-    <rect x="86" y="154" width="44" height="24" rx="7" fill="#FFB800"/>
-    <rect x="140" y="160" width="72" height="8" rx="4" fill="#F4F4F5"/>
-    <rect x="86" y="196" width="126" height="10" rx="5" fill="#27272A"/>
-    <rect x="86" y="196" width="94" height="10" rx="5" fill="#FFB800"/>
-    <rect x="86" y="218" width="126" height="10" rx="5" fill="#27272A"/>
-    <rect x="86" y="218" width="72" height="10" rx="5" fill="#10B981"/>
+  <!-- Satellite 1 (Top-Right): Битрикс24 для аналитики -->
+  <g filter="url(#cShadow)">
+    <rect x="438" y="34" width="214" height="92" rx="16" fill="#1B1D22" stroke="#3B82F6" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="454" y="50" width="38" height="24" rx="7" fill="#2563EB"/>
+    <text x="473" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="11" font-weight="800">Б24</text>
+    <text x="502" y="66" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="14" font-weight="800">Битрикс24</text>
+    <text x="454" y="92" fill="#E4E4E7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Для аналитики и продаж</text>
+    <text x="454" y="110" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="10">Воронки • Сделки • ROI</text>
   </g>
 
-  <!-- Matte Charcoal Analytics Module Right -->
-  <g>
-    <rect x="424" y="186" width="194" height="146" rx="16" fill="#1B1D22" stroke="#FFB800" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="444" y="208" width="84" height="8" rx="4" fill="#FFB800"/>
-    <rect x="444" y="224" width="128" height="6" rx="3" fill="#3F3F46"/>
-    <rect x="448" y="268" width="20" height="44" rx="4" fill="#27272A"/>
-    <rect x="478" y="252" width="20" height="60" rx="4" fill="#52525B"/>
-    <rect x="508" y="238" width="20" height="74" rx="4" fill="#F59E0B"/>
-    <rect x="538" y="224" width="20" height="88" rx="4" fill="#FFB800"/>
-    <rect x="568" y="246" width="20" height="66" rx="4" fill="#10B981"/>
+  <!-- CENTER HUB: 1С:Предприятие -->
+  <g filter="url(#cShadow)">
+    <rect x="228" y="138" width="224" height="148" rx="22" fill="#1E2027" stroke="#FFB800" stroke-width="2.5"/>
+    <rect x="298" y="156" width="84" height="44" rx="12" fill="url(#cGoldTop)"/>
+    <text x="340" y="186" text-anchor="middle" fill="#121316" font-family="Manrope, sans-serif" font-size="24" font-weight="800">1С</text>
+    <text x="340" y="226" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="16" font-weight="800">1С:Предприятие</text>
+    <text x="340" y="246" text-anchor="middle" fill="#D4D4D8" font-family="Inter, sans-serif" font-size="11.5">Центр учёта, цен и остатков</text>
+    <rect x="258" y="258" width="164" height="18" rx="9" fill="rgba(255,184,0,0.16)"/>
+    <text x="340" y="270" text-anchor="middle" fill="#FDE047" font-family="JetBrains Mono, monospace" font-size="9.5">ОБМЕН В РЕАЛЬНОМ ВРЕМЕНИ</text>
+  </g>
+
+  <!-- Satellite 2 (Bottom-Left): Кассовое оборудование для ритейла и опта -->
+  <g filter="url(#cShadow)">
+    <rect x="28" y="314" width="234" height="94" rx="16" fill="#1B1D22" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="44" y="330" width="44" height="24" rx="7" fill="#7C3AED"/>
+    <text x="66" y="346" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="10.5" font-weight="800">54-ФЗ</text>
+    <text x="98" y="346" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="13.5" font-weight="800">Кассы и ККТ</text>
+    <text x="44" y="372" fill="#E4E4E7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Для ритейла и опта</text>
+    <text x="44" y="390" fill="#D8B4FE" font-family="JetBrains Mono, monospace" font-size="10">АТОЛ • ФФД 1.2 • Честный ЗНАК</text>
+  </g>
+
+  <!-- Satellite 3 (Bottom-Right): Работа с ТСД для складов -->
+  <g filter="url(#cShadow)">
+    <rect x="418" y="314" width="234" height="94" rx="16" fill="#1B1D22" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.5"/>
+    <rect x="434" y="330" width="42" height="24" rx="7" fill="#10B981"/>
+    <text x="455" y="346" text-anchor="middle" fill="#0B1220" font-family="Manrope, sans-serif" font-size="11" font-weight="800">ТСД</text>
+    <text x="486" y="346" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="13.5" font-weight="800">Работа с ТСД</text>
+    <text x="434" y="372" fill="#E4E4E7" font-family="Inter, sans-serif" font-size="12" font-weight="600">Для складов и отгрузки</text>
+    <text x="434" y="390" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="10">Клеверенс • DataMobile • Ячейки</text>
   </g>
 </svg>

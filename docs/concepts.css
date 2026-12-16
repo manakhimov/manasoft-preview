@@ -65,6 +65,31 @@
 }
 .pill-action:hover { border-color: var(--primary); color: var(--primary); }
 
+/* Оригинальный логотип Манасофт */
+.brand__logo-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  padding: 2px;
+}
+.brand__logo-wrap--footer {
+  width: 60px;
+  height: 60px;
+}
+.brand__logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.22);
+}
+
 /* Hero Section */
 .mitok-hero {
   padding: 40px 0 64px;
@@ -824,7 +849,12 @@ html[data-theme="a"] .mobile-sticky-bar__btn--tg { background: rgba(56, 189, 248
 
 @media (max-width: 768px) {
   .pill-header-wrap { padding: 8px 12px 0; top: 4px; }
-  .pill-header { padding: 8px 14px; }
+  .pill-header { padding: 7px 10px; gap: 8px; }
+  .pill-header .brand { min-width: 0; flex: 1; gap: 8px; }
+  .pill-header .brand__logo-wrap { width: 40px; height: 40px; border-radius: 10px; }
+  .pill-header .brand__name { font-size: 14.5px; }
+  .pill-header .brand__sub { font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pill-header .header__actions { gap: 6px; }
   .pill-action--phone span { display: none; }
   .pill-action--phone { padding: 8px; }
   .task-finder { flex-direction: column; border-radius: 18px; padding: 10px; align-items: stretch; }

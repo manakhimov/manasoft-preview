@@ -218,6 +218,32 @@ button, input {
   flex-shrink: 0;
 }
 
+.brand__logo-wrap {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  padding: 2px;
+}
+
+.brand__logo-wrap--footer {
+  width: 58px;
+  height: 58px;
+}
+
+.brand__logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.22);
+}
+
 .brand__text {
   display: flex;
   flex-direction: column;

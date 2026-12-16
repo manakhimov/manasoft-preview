@@ -40,7 +40,7 @@
       campaign: 'bitrix24_crm',
       term: 'внедрение битрикс24 интеграция с 1с',
       eyebrow: 'Яндекс Директ: Битрикс24 CRM • Сквозная интеграция с 1С',
-      title: 'Внедрение Битрикс24 CRM с двусторонним обменом с 1С и сайтом',
+      title: 'Внедрение Битрикс24 CRM для аналитики и продаж с обменом с 1С',
       subtitle:
         'Настраиваем воронки продаж, телефонию, мессенджеры и автоматическое выставление счетов из 1С. Заявки с рекламы попадают менеджеру за 2 секунды без потерь.',
       cta: 'Рассчитать запуск Б24',
@@ -62,7 +62,7 @@
   const ECO_NODES = {
     '1c': {
       title: '1С:Предприятие — единое ядро учёта без ручного переноса',
-      desc: 'Настройка УТ, УНФ, БП или Розницы, перенос остатков, автоматический обмен с сайтом, банками и маркетплейсами.',
+      desc: 'Настройка УТ, УНФ, БП или Розницы, перенос остатков, автоматический обмен с Битрикс24, банками и маркетплейсами.',
       m1: 'от 5 дней',
       m1Lbl: 'старт внедрения',
       m2: '3 500 ₽/ч',
@@ -617,7 +617,7 @@
     b: {
       fontLabel: 'Golos Text',
       swatches: ['#FFFFFF', '#F5F6F8', '#1E5EFF'],
-      img: 'hero-3d-light.jpg',
+      img: 'hero-3d-light.svg',
     },
     c: {
       fontLabel: 'Manrope + Onest',
@@ -697,18 +697,16 @@
 
     if (q.includes('касс') || q.includes('фн') || q.includes('54') || q.includes('оборуд')) {
       targetSelector = '#hardware';
-    } else if (q.includes('тариф') || q.includes('итс') || q.includes('сопровож')) {
+    } else if (q.includes('тариф') || q.includes('сопровож')) {
       targetSelector = '#tariffs';
     } else if (q.includes('тсд') || q.includes('склад') || q.includes('клеверенс')) {
       svcFilter = 'tsd';
     } else if (q.includes('эдо') || q.includes('маркиров') || q.includes('знак')) {
-      svcFilter = 'edo';
-    } else if (q.includes('отчет') || q.includes('отчёт') || q.includes('контрагент')) {
-      svcFilter = 'otchetnost';
-    } else if (q.includes('фреш') || q.includes('облак')) {
-      svcFilter = 'cloud';
-    } else if (q.includes('crm') || q.includes('битрикс') || q.includes('б24')) {
+      svcFilter = 'kkt';
+    } else if (q.includes('crm') || q.includes('битрикс') || q.includes('б24') || q.includes('аналит')) {
       svcFilter = 'crm';
+    } else if (q.includes('внедр') || q.includes('доработ') || q.includes('отчет') || q.includes('отчёт') || q.includes('1с') || q.includes('1c')) {
+      svcFilter = '1c';
     }
 
     if (targetSelector === '#services-catalog') {
