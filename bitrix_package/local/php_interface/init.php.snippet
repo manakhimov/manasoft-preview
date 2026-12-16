@@ -1,0 +1,14 @@
+<?php
+/**
+ * Добавьте эти строки в ваш файл /local/php_interface/init.php
+ * (или создайте /local/php_interface/init.php, если его ещё нет).
+ */
+
+require_once $_SERVER['DOCUMENT_ROOT'] . '/local/php_interface/include/ManasoftDirectHelper.php';
+require_once $_SERVER['DOCUMENT_ROOT'] . '/local/php_interface/include/ManasoftCrmService.php';
+
+\Bitrix\Main\EventManager::getInstance()->addEventHandler(
+    'main',
+    'OnBeforeProlog',
+    ['ManasoftDirectHelper', 'captureUtm']
+);

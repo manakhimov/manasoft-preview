@@ -1,0 +1,9 @@
+/* Совместимость со штатной верхней панелью администратора Битрикс (#bx-panel) */
+#bx-panel {
+  position: relative;
+  z-index: 200;
+}
+
+.bx-panel-fixed .header {
+  top: 0;
+}
