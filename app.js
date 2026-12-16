@@ -632,8 +632,9 @@
     : '/assets/concepts/';
 
   function applyTheme(themeKey, updateUrl = false) {
-    const key = THEMES[themeKey] ? themeKey : 'a';
+    const key = THEMES[themeKey] ? themeKey : 'c';
     const cfg = THEMES[key];
+    document.documentElement.classList.add('theme-switching');
     document.documentElement.dataset.theme = key;
 
     if (hero3dImg) {
@@ -652,6 +653,12 @@
       btn.classList.toggle('is-active', btn.dataset.themeBtn === key);
     });
 
+    // Force synchronous style flush so theme colors snap cleanly without lag
+    void document.documentElement.offsetHeight;
+    window.requestAnimationFrame(() => {
+      document.documentElement.classList.remove('theme-switching');
+    });
+
     if (updateUrl && window.history && window.history.replaceState) {
       const nextUrl = new URL(window.location.href);
       nextUrl.searchParams.set('theme', key);
@@ -661,10 +668,183 @@
 
   const themeBtns = document.querySelectorAll('[data-theme-btn]');
   if (themeBtns.length > 0) {
-    const requestedTheme = (urlParams.get('theme') || 'a').toLowerCase();
-    applyTheme(THEMES[requestedTheme] ? requestedTheme : 'a', false);
+    const requestedTheme = (urlParams.get('theme') || 'c').toLowerCase();
+    applyTheme(THEMES[requestedTheme] ? requestedTheme : 'c', false);
     themeBtns.forEach((btn) => {
       btn.addEventListener('click', () => applyTheme(btn.dataset.themeBtn, true));
+    });
+  }
+
+  // Services Catalog Filter (1С, ЭДО, ТСД, Облако, CRM)
+  function applySvcFilter(cat) {
+    document.querySelectorAll('[data-svc-filter]').forEach((btn) => {
+      btn.classList.toggle('is-active', btn.dataset.svcFilter === cat);
+    });
+    document.querySelectorAll('[data-svc-cat]').forEach((card) => {
+      card.classList.toggle('is-hidden', cat !== 'all' && card.dataset.svcCat !== cat);
+    });
+  }
+
+  document.querySelectorAll('[data-svc-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => applySvcFilter(btn.dataset.svcFilter));
+  });
+
+  // Hero Task Finder & Quick Chips
+  function jumpToSolution(keyword) {
+    const q = String(keyword || '').toLowerCase();
+    let targetSelector = '#services-catalog';
+    let svcFilter = 'all';
+
+    if (q.includes('касс') || q.includes('фн') || q.includes('54') || q.includes('оборуд')) {
+      targetSelector = '#hardware';
+    } else if (q.includes('тариф') || q.includes('итс') || q.includes('сопровож')) {
+      targetSelector = '#tariffs';
+    } else if (q.includes('тсд') || q.includes('склад') || q.includes('клеверенс')) {
+      svcFilter = 'tsd';
+    } else if (q.includes('эдо') || q.includes('маркиров') || q.includes('знак')) {
+      svcFilter = 'edo';
+    } else if (q.includes('отчет') || q.includes('отчёт') || q.includes('контрагент')) {
+      svcFilter = 'otchetnost';
+    } else if (q.includes('фреш') || q.includes('облак')) {
+      svcFilter = 'cloud';
+    } else if (q.includes('crm') || q.includes('битрикс') || q.includes('б24')) {
+      svcFilter = 'crm';
+    }
+
+    if (targetSelector === '#services-catalog') {
+      applySvcFilter(svcFilter);
+    }
+    const targetEl = document.querySelector(targetSelector);
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  const taskFinderForm = document.getElementById('taskFinderForm');
+  if (taskFinderForm) {
+    taskFinderForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('taskFinderInput');
+      jumpToSolution(input ? input.value : '');
+    });
+  }
+
+  document.querySelectorAll('[data-quick-jump]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const input = document.getElementById('taskFinderInput');
+      if (input) input.value = btn.textContent.trim();
+      jumpToSolution(btn.dataset.quickJump + ' ' + btn.textContent);
+    });
+  });
+
+  // Blog & Knowledge Base Article Modal
+  const ARTICLES = {
+    'blog-1': {
+      badge: 'Блог • Маркировка и ККТ',
+      title: 'Разрешительный режим на кассах 1С: что проверить до конца месяца',
+      blocks: [
+        ['1. Прошивка ККТ и драйвер', 'Проверьте, что касса АТОЛ / ШТРИХ-М работает на актуальном ФФД 1.2 и свежем драйвере в 1С, чтобы не блокировались чеки маркированных товаров.'],
+        ['2. Локальный модуль Честный ЗНАК', 'Установите локальный модуль проверки кодов: при падении интернета касса продолжит пробивать чеки без зависания очереди.'],
+        ['3. Тестовый чек перед сменой', 'Выполните проверку 1 кода DataMatrix в РМК 1С — это занимает 3 минуты и страхует от штрафов.'],
+      ],
+    },
+    'blog-2': {
+      badge: 'Блог • 1С + Битрикс24',
+      title: 'Как мы убрали ручной перенос счетов между CRM и 1С:УНФ',
+      blocks: [
+        ['Проблема', 'Менеджеры тратили по 20–25 минут на ручное заведение контрагента и позиций в 1С после каждой заявки в Битрикс24.'],
+        ['Решение Манасофт', 'Настроили двусторонний обмен: карточка сделки в Б24 автоматически создаёт заказ покупателя, резерв на складе и PDF-счёт в 1С:УНФ.'],
+        ['Результат', 'Время выставления счёта сократилось до 2 минут, а менеджер видит реальную оплату прямо в CRM.'],
+      ],
+    },
+    'blog-3': {
+      badge: 'Блог • Склад и ТСД',
+      title: 'Клеверенс или DataMobile: что выбрать для склада 1С на 3–10 ТСД',
+      blocks: [
+        ['Клеверенс (Склад 15)', 'Отлично подходит для быстрого старта в типовых 1С:УТ и УНФ, удобные готовые операции приёмки, отгрузки и инвентаризации.'],
+        ['DataMobile', 'Выгодно для сложных сценариев адресного хранения и больших парков терминалов с гибкими лицензиями.'],
+        ['Что делаем мы', 'Сравниваем оба варианта под вашу конфигурацию 1С и бюджет на бесплатном аудите за 30 минут.'],
+      ],
+    },
+    'kb-1': {
+      badge: 'База знаний • Чек-лист 54-ФЗ',
+      title: 'Чек-лист подготовки кассы и 1С к разрешительному режиму',
+      blocks: [
+        ['Шаг 1', 'Обновить конфигурацию 1С (Розница / УТ / УНФ) до актуального релиза.'],
+        ['Шаг 2', 'Проверить срок действия ФН и УКЭП, получить API-ключ в личном кабинете Честного ЗНАКа.'],
+        ['Шаг 3', 'Включить проверку кодов в настройках маркировки 1С и проверить работу 2D-сканера в режиме эмуляции COM-порта.'],
+      ],
+    },
+    'kb-2': {
+      badge: 'База знаний • Склад и ТСД',
+      title: 'Памятка: запуск адресного хранения в 1С без остановки отгрузок',
+      blocks: [
+        ['1. Зонирование', 'Разбейте склад на зоны и пронумеруйте ячейки на стеллажах штрихкодами до запуска ТСД.'],
+        ['2. Пилотная группа', 'Запустите адресное хранение сначала на 1 зоне с самыми ходовыми SKU, обучив старших кладовщиков за 2 часа.'],
+        ['3. Инвентаризация по зонам', 'Пересчитывайте ячейки по очереди на ТСД — отгрузки по остальным зонам не останавливаются.'],
+      ],
+    },
+    'kb-3': {
+      badge: 'База знаний • Битрикс24 + 1С',
+      title: 'Гайд: сквозная воронка от Яндекс Директа до счёта в 1С',
+      blocks: [
+        ['1. Передача UTM и ClientID', 'Сайт сохраняет utm_campaign, yclid и _ym_uid в карточку лида Битрикс24.'],
+        ['2. Резерв и счёт в 1С', 'По смене стадии сделки в Б24 создаётся Заказ клиента в 1С с автоматическим резервом остатков.'],
+        ['3. Оффлайн-конверсии', 'После оплаты в 1С статус возвращается в Б24 и передаётся в Яндекс Метрику для обучения Директа.'],
+      ],
+    },
+  };
+
+  document.querySelectorAll('[data-open-article]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const item = ARTICLES[btn.dataset.openArticle];
+      if (!item) return;
+      document.getElementById('articleModalBadge').textContent = item.badge;
+      document.getElementById('articleModalTitle').textContent = item.title;
+      const body = document.getElementById('articleModalBody');
+      body.innerHTML = '';
+      item.blocks.forEach(([h, t]) => {
+        const box = document.createElement('div');
+        box.className = 'case-modal-box';
+        const strong = document.createElement('strong');
+        strong.textContent = h;
+        box.appendChild(strong);
+        box.appendChild(document.createTextNode(t));
+        body.appendChild(box);
+      });
+      document.getElementById('articleModalCta').onclick = () => {
+        closeAllModals();
+        document.getElementById('leadModalSource').textContent = item.title;
+        document.getElementById('leadModalServiceInput').value = item.badge;
+        openModal('leadModal');
+      };
+      openModal('articleModal');
+    });
+  });
+
+  // Floating Quick-Contact Widget
+  const fabWidget = document.getElementById('fabWidget');
+  const fabToggle = document.getElementById('fabToggle');
+  const fabMenu = document.getElementById('fabMenu');
+  if (fabWidget) {
+    const syncFabVisibility = () => {
+      fabWidget.classList.toggle('is-shown', window.scrollY > 240);
+    };
+    window.addEventListener('scroll', syncFabVisibility, { passive: true });
+    syncFabVisibility();
+  }
+  if (fabToggle && fabMenu) {
+    fabToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = fabMenu.hidden;
+      fabMenu.hidden = !isHidden;
+      fabToggle.setAttribute('aria-expanded', String(isHidden));
+    });
+    document.addEventListener('click', (e) => {
+      if (!fabMenu.hidden && !fabMenu.contains(e.target) && e.target !== fabToggle) {
+        fabMenu.hidden = true;
+        fabToggle.setAttribute('aria-expanded', 'false');
+      }
     });
   }
 
@@ -683,7 +863,9 @@
   }
 
   // Smooth Scroll Reveal Animations (safe fallback if IntersectionObserver unavailable)
-  const revealTargets = document.querySelectorAll('.service-card, .case-card, .price-card, .arch-step, .wf-item');
+  const revealTargets = document.querySelectorAll(
+    '.editorial-card, .turnkey-card, .svc-item, .hw-card, .kb-card, .price-card, .service-card, .case-card, .arch-step, .wf-item'
+  );
   if ('IntersectionObserver' in window && revealTargets.length > 0) {
     const io = new IntersectionObserver(
       (entries) => {

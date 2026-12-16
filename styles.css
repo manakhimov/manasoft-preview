@@ -2020,6 +2020,10 @@ button, input {
   gap: 14px;
 }
 
+.inspector-grid > * {
+  min-width: 0;
+}
+
 .inspector-label {
   margin: 0 0 8px;
   font-size: 13px;
@@ -2037,6 +2041,8 @@ button, input {
   font-size: 12px;
   line-height: 1.5;
   overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
   max-height: 360px;
 }
 

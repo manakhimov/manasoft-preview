@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="a">
+<html lang="ru" data-theme="c">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Манасофт — Автоматизация 1С, склада и Битрикс24 под ключ | СПб, Псков, РФ</title>
-  <meta name="description" content="Официальный 1С:Франчайзи. Внедрение и сопровождение 1С, автоматизация склада (ТСД и Клеверенс), Битрикс24 CRM и торговое оборудование с гарантией по договору SLA.">
+  <title>Манасофт — Сервисы 1С, автоматизация склада, маркировка и Битрикс24 | СПб, Псков</title>
+  <meta name="description" content="Официальный 1С:Франчайзи Манасофт. Внедрение и сопровождение 1С, сервисы ИТС, автоматизация склада на ТСД (Клеверенс), маркировка Честный ЗНАК, онлайн-кассы и Битрикс24.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
@@ -13,99 +13,88 @@
 </head>
 <body>
 
-  <!-- 3-Concept Visual Design Switcher -->
+  <!-- Панель переключения 3 дизайн-концептов -->
   <div class="studio-bar" id="studioBar">
     <div class="container studio-bar__inner">
       <div class="studio-bar__left">
         <span class="studio-bar__label">
           <span class="pulse-dot"></span>
-          Дизайн-концепт:
+          Визуальный стиль:
         </span>
         <div class="studio-tabs" role="tablist" aria-label="Выбор визуального концепта">
-          <button type="button" class="studio-tab is-active" data-theme-btn="a">
-            <span class="studio-tab__dot" style="background: #3B82F6;"></span>
-            A · Tech Dark
+          <button type="button" class="studio-tab is-active" data-theme-btn="c">
+            <span class="studio-tab__dot" style="background: #FFB800;"></span>
+            C · Графит + Янтарь 1С
           </button>
           <button type="button" class="studio-tab" data-theme-btn="b">
             <span class="studio-tab__dot" style="background: #F8FAFC;"></span>
             B · Светлый минимализм
           </button>
-          <button type="button" class="studio-tab" data-theme-btn="c">
-            <span class="studio-tab__dot" style="background: #FFB800;"></span>
-            C · Графит + Янтарь 1С
+          <button type="button" class="studio-tab" data-theme-btn="a">
+            <span class="studio-tab__dot" style="background: #3B82F6;"></span>
+            A · Tech Dark
           </button>
         </div>
       </div>
       <div class="studio-bar__right">
         <div class="theme-meta-chip" id="themeMetaChip">
           <span class="theme-swatches" id="themeSwatches">
-            <i style="background:#060913"></i><i style="background:#3B82F6"></i><i style="background:#06B6D4"></i>
+            <i style="background:#121316"></i><i style="background:#FAF9F5"></i><i style="background:#FFB800"></i>
           </span>
-          <span id="themeFontLabel">Unbounded + Onest</span>
+          <span id="themeFontLabel">Manrope + Onest</span>
         </div>
         <a href="/modernize/" class="studio-link-alt">Модернизация INTEC →</a>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Header -->
-  <header class="header" id="siteHeader">
-    <div class="container header__inner">
+  <!-- Плавающая pill-шапка -->
+  <div class="pill-header-wrap">
+    <header class="pill-header" id="siteHeader">
       <a href="#top" class="brand" aria-label="Манасофт — на главную">
         <svg class="brand__mark" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <rect width="38" height="38" rx="10" fill="#0B1220"/>
-          <path d="M9.5 26V12H13.5L19 20.5L24.5 12H28.5V26H24.8V18.2L20.1 25.3H17.9L13.2 18.2V26H9.5Z" fill="#FFFFFF"/>
-          <circle cx="29.5" cy="9.5" r="3" fill="#F59E0B"/>
+          <rect width="38" height="38" rx="11" fill="#FFB800"/>
+          <path d="M9.5 26V12H13.5L19 20.5L24.5 12H28.5V26H24.8V18.2L20.1 25.3H17.9L13.2 18.2V26H9.5Z" fill="#121316"/>
+          <circle cx="30" cy="9" r="3" fill="#121316"/>
         </svg>
         <span class="brand__text">
           <span class="brand__name">МАНАСОФТ</span>
-          <span class="brand__sub">1С:Франчайзи • СПб и Псков</span>
+          <span class="brand__sub">1С:Франчайзи · Склад · Б24</span>
         </span>
       </a>
 
       <nav class="nav" aria-label="Основная навигация">
-        <a href="/uslugi/1c/" class="nav__link">1С</a>
-        <a href="/uslugi/sklad-tsd/" class="nav__link">Склад и ТСД</a>
-        <a href="/uslugi/bitrix24/" class="nav__link">Битрикс24</a>
-        <a href="/uslugi/oborudovanie/" class="nav__link">Оборудование</a>
-        <a href="#calculator" class="nav__link">Калькулятор</a>
-        <a href="#cases" class="nav__link">Кейсы</a>
-        <a href="#contacts" class="nav__link">Контакты</a>
+        <a href="#turnkey" class="nav__link">Услуги</a>
+        <a href="#services-catalog" class="nav__link">Сервисы 1С</a>
+        <a href="#hardware" class="nav__link">Оборудование</a>
+        <a href="#tariffs" class="nav__link">Тарифы</a>
+        <a href="#kb" class="nav__link">База знаний</a>
+        <a href="#blog" class="nav__link">Блог</a>
       </nav>
 
       <div class="header__actions">
-        <div class="header__messengers">
-          <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--tg" aria-label="Написать в Telegram" title="Telegram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M21.94 3.45a1.2 1.2 0 0 0-1.26-.17L2.63 10.67a1.15 1.15 0 0 0 .08 2.16l4.47 1.49 1.72 5.45a1.05 1.05 0 0 0 1.77.41l2.58-2.55 4.42 3.27a1.25 1.25 0 0 0 1.97-.74l2.74-15.4a1.2 1.2 0 0 0-.44-1.31ZM9.74 14.37l-.38 3.63-1.15-3.65 9.88-6.4-8.35 6.42Z"/>
-            </svg>
-          </a>
-          <a href="https://wa.me/79215666871" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--wa" aria-label="Написать в WhatsApp" title="WhatsApp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12.04 2C6.53 2 2.06 6.47 2.06 11.98c0 1.98.58 3.84 1.59 5.41L2.5 22l4.74-1.24a9.93 9.93 0 0 0 4.8 1.22c5.51 0 9.98-4.47 9.98-9.98S17.55 2 12.04 2Zm5.8 14.13c-.24.68-1.42 1.3-1.97 1.38-.52.08-1.18.11-1.9-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.6-.38.8-.38h.58c.19 0 .44-.07.69.53.25.61.86 2.1.94 2.25.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.12 1.34 2.42 1.49.3.15.48.12.66-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.74-.16 1.42Z"/>
-            </svg>
-          </a>
-        </div>
-
-        <a href="tel:+79215666871" class="header__phone">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <a href="tel:+79215666871" class="pill-action pill-action--phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
           <span>+7 (921) 566-68-71</span>
         </a>
-
-        <button type="button" class="btn btn--primary btn--sm header__cta" data-open-lead="Расчёт проекта">
-          Рассчитать проект
+        <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--tg" aria-label="Telegram" title="Telegram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21.94 3.45a1.2 1.2 0 0 0-1.26-.17L2.63 10.67a1.15 1.15 0 0 0 .08 2.16l4.47 1.49 1.72 5.45a1.05 1.05 0 0 0 1.77.41l2.58-2.55 4.42 3.27a1.25 1.25 0 0 0 1.97-.74l2.74-15.4a1.2 1.2 0 0 0-.44-1.31ZM9.74 14.37l-.38 3.63-1.15-3.65 9.88-6.4-8.35 6.42Z"/>
+          </svg>
+        </a>
+        <button type="button" class="btn btn--primary btn--sm header__cta" data-open-lead="Удалённая помощь / Консультация">
+          Помощь 1С
         </button>
-
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span><span></span><span></span>
         </button>
       </div>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <!-- Mobile Navigation Drawer -->
+  <!-- Мобильное меню -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer__panel">
       <div class="mobile-drawer__top">
@@ -113,13 +102,13 @@
         <button type="button" class="modal__close" id="closeMobileDrawer" aria-label="Закрыть меню">×</button>
       </div>
       <nav class="mobile-drawer__nav">
-        <a href="/uslugi/" class="mobile-drawer__link">Все услуги</a>
-        <a href="/uslugi/1c/" class="mobile-drawer__link">Внедрение и доработка 1С</a>
-        <a href="/uslugi/sklad-tsd/" class="mobile-drawer__link">Склад, ТСД и Клеверенс</a>
-        <a href="/uslugi/bitrix24/" class="mobile-drawer__link">Битрикс24 CRM + 1С</a>
-        <a href="/uslugi/oborudovanie/" class="mobile-drawer__link">Торговое оборудование и 54-ФЗ</a>
-        <a href="#calculator" class="mobile-drawer__link">Калькулятор стоимости</a>
-        <a href="#contacts" class="mobile-drawer__link">Офисы и контакты</a>
+        <a href="#turnkey" class="mobile-drawer__link">Услуги под ключ</a>
+        <a href="#services-catalog" class="mobile-drawer__link">Сервисы 1С и Б24</a>
+        <a href="#hardware" class="mobile-drawer__link">Кассы, сканеры, ТСД</a>
+        <a href="#tariffs" class="mobile-drawer__link">Тарифы сопровождения</a>
+        <a href="#kb" class="mobile-drawer__link">База знаний и инструкции</a>
+        <a href="#blog" class="mobile-drawer__link">Блог 2026</a>
+        <a href="#contacts" class="mobile-drawer__link">Контакты и офисы</a>
       </nav>
       <div class="mobile-drawer__contacts">
         <a href="tel:+79215666871" class="btn btn--primary btn--full">Позвонить: +7 (921) 566-68-71</a>
@@ -127,14 +116,14 @@
           <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">Telegram</a>
           <a href="https://wa.me/79215666871" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full">WhatsApp</a>
         </div>
-        <p class="mobile-drawer__hours">Пн–Пт 9:00–18:00 • Санкт-Петербург и Псков</p>
+        <p class="mobile-drawer__hours">Пн–Пт 9:00–18:00 • СПб и Псков</p>
       </div>
     </div>
   </div>
 
   <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
+    <!-- 1. HERO: Поисковик решений + быстрые теги + SLA-карта & 3D сцена -->
+    <section class="hero mitok-hero">
       <div class="container hero__grid">
         <div class="hero__content">
           <div class="eyebrow">
@@ -143,94 +132,82 @@
           </div>
 
           <h1 class="hero__title" id="heroTitle">
-            Автоматизируем учёт, склад и продажи на базе 1С и Битрикс24
+            Сервисы, внедрение и поддержка для стабильной работы <span class="marker-pill">вашей 1С</span>
           </h1>
 
           <p class="hero__subtitle" id="heroSubtitle">
-            Внедряем и дорабатываем 1С, запускаем адресный склад с ТСД и маркировкой, связываем CRM и сайт с учётной системой. Старт работ от 5 дней с прозрачной сметой и поддержкой по договору SLA.
+            Внедряем и дорабатываем 1С, запускаем склад на ТСД и Клеверенс, настраиваем маркировку, кассы 54-ФЗ и Битрикс24. Подписка без простоев — держим ваш учёт и торговлю в рабочем состоянии.
           </p>
 
-          <div class="hero__ctas">
-            <a href="#calculator" class="btn btn--primary btn--lg" id="heroPrimaryCta">
-              Рассчитать стоимость за 1 мин
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M5 12h14M13 5l7 7-7 7"/>
-              </svg>
-            </a>
-            <button type="button" class="btn btn--outline btn--lg" id="heroSecondaryCta" data-open-lead="Бесплатный аудит 1С и Б24">
-              Бесплатный аудит за 30 мин
-            </button>
+          <!-- Интерактивный поиск задач (как на mitok.ru) -->
+          <form class="task-finder" id="taskFinderForm" role="search">
+            <input type="text" id="taskFinderInput" placeholder="Какая задача? Маркировка, ЭДО, ТСД, Битрикс24, касса..." aria-label="Поиск задачи по 1С и автоматизации">
+            <button type="submit" class="btn btn--primary">Подобрать решение →</button>
+          </form>
+
+          <!-- Быстрые теги-фильтры -->
+          <div class="quick-chips" aria-label="Быстрый переход по задачам">
+            <button type="button" class="quick-chip" data-quick-jump="markirovka">Маркировка</button>
+            <button type="button" class="quick-chip" data-quick-jump="its">1С:ИТС</button>
+            <button type="button" class="quick-chip" data-quick-jump="edo">ЭДО</button>
+            <button type="button" class="quick-chip" data-quick-jump="tsd">Склад и ТСД</button>
+            <button type="button" class="quick-chip" data-quick-jump="crm">Битрикс24</button>
+            <button type="button" class="quick-chip" data-quick-jump="kkt">Онлайн-касса</button>
+            <button type="button" class="quick-chip" data-quick-jump="fn">Замена ФН</button>
           </div>
 
-          <div class="hero__proof">
-            <div class="proof-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-              <span>Работа по договору и SLA</span>
+          <!-- 3 счётчика доверия с разделителями -->
+          <div class="hero-kpis">
+            <div class="hero-kpi">
+              <strong>354+</strong>
+              <span>проектов внедрения 1С и склада</span>
             </div>
-            <div class="proof-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-              <span>12+ лет реальных внедрений</span>
+            <div class="hero-kpi">
+              <strong>15 мин</strong>
+              <span>реакция по договору SLA</span>
             </div>
-            <div class="proof-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-              <span>Двусторонний обмен 1С ↔ Б24</span>
+            <div class="hero-kpi">
+              <strong>12+ лет</strong>
+              <span>официальный статус 1С:Франчайзи</span>
             </div>
-          </div>
-
-          <div class="direct-intent-strip" role="tablist" aria-label="Подмена оффера под Яндекс Директ">
-            <span class="direct-intent-strip__lbl">Оффер Директа:</span>
-            <button type="button" class="direct-pill is-active" data-intent="general">Общая</button>
-            <button type="button" class="direct-pill" data-intent="1c">1С</button>
-            <button type="button" class="direct-pill" data-intent="tsd">Склад/ТСД</button>
-            <button type="button" class="direct-pill" data-intent="b24">Битрикс24</button>
-            <button type="button" class="direct-pill" data-intent="kkt">Кассы</button>
           </div>
         </div>
 
-        <!-- 3D Interactive Parallax Hero Stage -->
+        <!-- Правая колонка: 3D-сцена + наклоненная «Карта сопровождения SLA» -->
         <div class="hero__visual hero-3d-wrap">
           <div class="hero-3d-stage" id="hero3dStage">
             <div class="hero-3d-glow" aria-hidden="true"></div>
             <div class="hero-3d-media">
-              <img id="hero3dImg" src="/assets/concepts/hero-3d-dark.svg" alt="3D-визуализация системы автоматизации Манасофт">
+              <img id="hero3dImg" src="/assets/concepts/hero-3d-amber.svg" alt="3D-визуализация системы автоматизации Манасофт">
               <div class="hud-badge hud-badge--top">
                 <span class="hud-badge__dot"></span>
                 <div>
                   <strong>1С ↔ Битрикс24</strong>
-                  <span>синхронизация за 2 сек</span>
-                </div>
-              </div>
-              <div class="hud-badge hud-badge--bottom">
-                <div>
-                  <strong>ТСД • 99,8%</strong>
-                  <span>точность сборки склада</span>
+                  <span>обмен без потерь</span>
                 </div>
               </div>
             </div>
 
-            <div class="hero-3d-tabs-wrap">
-              <div class="ecosystem-tabs" role="tablist" aria-label="Узлы экосистемы">
-                <button type="button" class="eco-tab is-active" data-node="1c">1С:Предприятие</button>
-                <button type="button" class="eco-tab" data-node="tsd">Склад и ТСД</button>
-                <button type="button" class="eco-tab" data-node="b24">Битрикс24</button>
-                <button type="button" class="eco-tab" data-node="kkt">Кассы и 54-ФЗ</button>
+            <!-- Карта сопровождения (по мотивам prescription card mitok.ru) -->
+            <div class="sla-card-tilted">
+              <div class="sla-card-tilted__head">
+                <span class="sla-card-tilted__num">ДОГОВОР №SLA-2026</span>
+                <span class="sla-card-tilted__status">● СТАБИЛЬНО</span>
               </div>
-
-              <div class="ecosystem-readout" id="ecoReadout">
-                <div class="ecosystem-readout__main">
-                  <strong id="ecoTitle">1С:Предприятие — единое ядро учёта без ручного переноса</strong>
-                  <p id="ecoDesc">Настройка УТ, УНФ, БП или Розницы, перенос остатков, автоматический обмен с сайтом, банками и маркетплейсами.</p>
+              <div class="sla-card-tilted__title">Сопровождение ПРОФ · 12 мес</div>
+              <div class="sla-card-tilted__rows">
+                <div><span>Обновления 1С и расширений</span><b>еженедельно</b></div>
+                <div><span>Линия инженеров 1С</span><b>до 15 мин</b></div>
+                <div><span>Обмен 1С ↔ Б24 и сайт</span><b>под контролем</b></div>
+                <div><span>Сервисы ИТС и 1С-ЭДО</span><b>подключены</b></div>
+                <div><span>Резервное копирование</span><b>ежедневно</b></div>
+              </div>
+              <div class="sla-card-tilted__foot">
+                <div>
+                  <small>АБОНЕНТСКАЯ СТАВКА</small>
+                  <strong class="sla-card-tilted__price">от 19 900 ₽/мес</strong>
                 </div>
-                <div class="ecosystem-readout__metrics">
-                  <div class="eco-metric">
-                    <span class="eco-metric__val" id="ecoMetric1">от 5 дней</span>
-                    <span class="eco-metric__lbl" id="ecoMetric1Lbl">старт внедрения</span>
-                  </div>
-                  <div class="eco-metric">
-                    <span class="eco-metric__val" id="ecoMetric2">3 500 ₽/ч</span>
-                    <span class="eco-metric__lbl" id="ecoMetric2Lbl">ставка по договору</span>
-                  </div>
-                </div>
+                <button type="button" class="btn btn--primary btn--sm" data-open-lead="Сопровождение ПРОФ (19 900 ₽/мес)">Подключить</button>
               </div>
             </div>
           </div>
@@ -238,201 +215,473 @@
       </div>
     </section>
 
-    <!-- Vendor & Tech Strip -->
-    <section class="vendor-strip" aria-label="Технологические партнёры">
-      <div class="container vendor-strip__inner">
-        <span class="vendor-strip__label">Официальные компетенции и оборудование:</span>
-        <div class="vendor-strip__items">
-          <span class="vendor-pill vendor-pill--1c">1С:Франчайзи</span>
-          <span class="vendor-pill">Битрикс24</span>
-          <span class="vendor-pill">Клеверенс</span>
-          <span class="vendor-pill">DataMobile</span>
-          <span class="vendor-pill">Честный ЗНАК</span>
-          <span class="vendor-pill">АТОЛ</span>
-          <span class="vendor-pill">ШТРИХ-М</span>
-          <span class="vendor-pill">1С-Битрикс</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services Bento Grid -->
-    <section class="section" id="services">
+    <!-- 2. СВЕЖЕЕ ИЗ БЛОГА (3 колонки) -->
+    <section class="section" id="blog">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">Направления работы</span>
-            <h2 class="section-title">Решения под задачи торговли, склада и B2B-компаний</h2>
+            <span class="section-kicker">🔥 Горячие темы недели</span>
+            <h2 class="section-title">Свежее из блога Манасофт</h2>
+            <p class="section-desc">Разборы законов, маркировки, касс и обновлений 1С — простым языком без канцелярита.</p>
           </div>
-          <p class="section-desc">
-            Не продаём «часы программиста вслепую». Фиксируем задачи, сроки и стоимость до старта работ — с понятной ценовой политикой без дублей.
-          </p>
+          <button type="button" class="btn btn--outline btn--sm" data-open-lead="Подписка на разборы по 1С и маркировке">Задать вопрос авторам →</button>
         </div>
 
-        <div class="bento-grid">
-          <!-- Featured Card 1 -->
-          <article class="service-card service-card--featured">
-            <div class="service-card__top">
-              <div class="service-icon service-icon--amber">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M12 18v2M7 9h4M7 13h10"/>
-                </svg>
-              </div>
-              <span class="service-tag">Ключевое направление</span>
+        <div class="three-col-grid">
+          <article class="editorial-card">
+            <div class="editorial-card__meta">
+              <span class="cat-pill cat-pill--amber">Маркировка</span>
+              <time>12 дек. 2026</time>
             </div>
-            <h3 class="service-card__title">1С:Предприятие — внедрение, доработка и сопровождение</h3>
-            <p class="service-card__text">
-              Переводим учёт в актуальные конфигурации (УТ 11, УНФ, БП 3.0, ЗУП, Розница, ERP), дорабатываем отчёты и обмены без поломки типовых обновлений.
-            </p>
-            <ul class="service-list">
-              <li>Аудит текущей базы 1С и исправление ошибок учёта за 1–2 дня</li>
-              <li>Настройка обменов с банками, ЭДО, маркетплейсами и сайтом</li>
-              <li>Абонентское сопровождение с реакцией по SLA от 15 минут</li>
-            </ul>
-            <div class="service-card__footer">
-              <div>
-                <span class="service-price-label">Стоимость работ</span>
-                <strong class="service-price">от 3 500 ₽/час</strong>
-              </div>
-              <div class="service-card__actions">
-                <a href="/uslugi/1c/" class="btn btn--outline btn--sm">Подробнее</a>
-                <button type="button" class="btn btn--primary btn--sm" data-open-lead="1С: Внедрение и доработка">Обсудить задачу</button>
-              </div>
+            <h3>Разрешительный режим на кассах 1С: что проверить до конца месяца</h3>
+            <p>Почему касса начинает тормозить при сканировании DataMatrix и как включить локальный модуль проверки в 1С:Розница и УТ.</p>
+            <button type="button" class="link-arrow" data-open-article="blog-1">читать разбор →</button>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__meta">
+              <span class="cat-pill cat-pill--blue">1С + Битрикс24</span>
+              <time>28 нояб. 2026</time>
+            </div>
+            <h3>Как мы убрали ручной перенос счетов между CRM и 1С:УНФ</h3>
+            <p>Реальный разбор: менеджеры тратили по 25 минут на счёт. После настройки обмена сделка в Б24 создаёт заказ и резерв в 1С за 2 секунды.</p>
+            <button type="button" class="link-arrow" data-open-article="blog-2">читать разбор →</button>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__meta">
+              <span class="cat-pill cat-pill--emerald">Склад и ТСД</span>
+              <time>14 нояб. 2026</time>
+            </div>
+            <h3>Клеверенс или DataMobile: что выбрать для склада 1С на 3–10 ТСД</h3>
+            <p>Сравниваем стоимость лицензий, работу в офлайне, адресное хранение и скорость приёмки маркированных товаров.</p>
+            <button type="button" class="link-arrow" data-open-article="blog-3">читать разбор →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ЧТО МЫ ДЕЛАЕМ ПОД КЛЮЧ (4 карточки с прямой ссылкой на посадочные) -->
+    <section class="section section--muted" id="turnkey">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">🩺 Услуги 1С и интеграции</span>
+            <h2 class="section-title">Что мы делаем под ключ</h2>
+            <p class="section-desc">Проекты внедрения, склад, CRM и кассовое оборудование — собрали по реальным болям клиентов.</p>
+          </div>
+          <a href="/uslugi/" class="btn btn--outline btn--sm">Все услуги →</a>
+        </div>
+
+        <div class="four-col-grid">
+          <article class="turnkey-card">
+            <div class="pastel-icon pastel-icon--amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 20h10M12 18v2"/></svg>
+            </div>
+            <h3>Внедрение и доработка 1С</h3>
+            <p>УТ 11, УНФ, БП 3.0, ЗУП, Розница. Дорабатываем через расширения без срыва обновлений. От 3 500 ₽/час.</p>
+            <div class="turnkey-card__foot">
+              <a href="/uslugi/1c/" class="link-arrow">подробнее →</a>
             </div>
           </article>
 
-          <!-- Featured Card 2 -->
-          <article class="service-card service-card--featured">
-            <div class="service-card__top">
-              <div class="service-icon service-icon--emerald">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10M7 8h4M7 16h6"/>
-                </svg>
-              </div>
-              <span class="service-tag service-tag--emerald">Клеверенс • DataMobile</span>
+          <article class="turnkey-card">
+            <div class="pastel-icon pastel-icon--emerald">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
             </div>
-            <h3 class="service-card__title">Автоматизация склада, ТСД и маркировки «Честный ЗНАК»</h3>
-            <p class="service-card__text">
-              Устраняем пересортицу и ускоряем сборку заказов в 2–3 раза: подбор терминалов сбора данных, настройка ПО Клеверенс / DataMobile и адресного хранения в 1С.
-            </p>
-            <ul class="service-list">
-              <li>Приёмка, отгрузка, ордерный склад и инвентаризация по штрихкодам</li>
-              <li>Полный цикл маркировки: Честный ЗНАК, ЕГАИС, ВетИС «Меркурий»</li>
-              <li>Обучение кладовщиков и запуск рабочих мест на складе</li>
-            </ul>
-            <div class="service-card__footer">
-              <div>
-                <span class="service-price-label">Запуск склада</span>
-                <strong class="service-price">от 35 000 ₽</strong>
-              </div>
-              <div class="service-card__actions">
-                <a href="/uslugi/sklad-tsd/" class="btn btn--outline btn--sm">Подробнее</a>
-                <button type="button" class="btn btn--primary btn--sm" data-open-lead="Автоматизация склада и ТСД">Подобрать ТСД и ПО</button>
-              </div>
+            <h3>Склад на ТСД и Маркировка</h3>
+            <p>Клеверенс, DataMobile, адресное хранение и Честный ЗНАК под ключ. Ускоряем сборку в 2–3 раза. От 35 000 ₽.</p>
+            <div class="turnkey-card__foot">
+              <a href="/uslugi/sklad-tsd/" class="link-arrow">подробнее →</a>
             </div>
           </article>
 
-          <!-- Standard Card 3 -->
-          <article class="service-card">
-            <div class="service-card__top">
-              <div class="service-icon service-icon--blue">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
-              </div>
-              <span class="service-tag service-tag--blue">CRM + Интеграции</span>
+          <article class="turnkey-card">
+            <div class="pastel-icon pastel-icon--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
             </div>
-            <h3 class="service-card__title">Битрикс24 CRM и сквозная аналитика</h3>
-            <p class="service-card__text">
-              Внедряем воронки продаж, подключаем телефонию, Telegram/WhatsApp, формы сайта и двусторонний обмен с 1С, чтобы ни одна заявка из Директа не потерялась.
-            </p>
-            <ul class="service-list">
-              <li>Двусторонняя синхронизация счетов, заказов и контрагентов с 1С</li>
-              <li>Фиксация UTM-меток Яндекс Директа в карточке сделки</li>
-            </ul>
-            <div class="service-card__footer">
-              <div>
-                <span class="service-price-label">Внедрение CRM</span>
-                <strong class="service-price">от 39 000 ₽</strong>
-              </div>
-              <div class="service-card__actions">
-                <a href="/uslugi/bitrix24/" class="btn btn--outline btn--sm">Подробнее</a>
-                <button type="button" class="btn btn--primary btn--sm" data-open-lead="Внедрение Битрикс24 CRM">Заказать внедрение</button>
-              </div>
+            <h3>Битрикс24 CRM + обмен с 1С</h3>
+            <p>Воронки, телефония, мессенджеры, UTM из Директа и двусторонний обмен счетами с 1С. От 39 000 ₽.</p>
+            <div class="turnkey-card__foot">
+              <a href="/uslugi/bitrix24/" class="link-arrow">подробнее →</a>
             </div>
           </article>
 
-          <!-- Standard Card 4 -->
-          <article class="service-card">
-            <div class="service-card__top">
-              <div class="service-icon service-icon--purple">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h3M14 15h2"/>
-                </svg>
-              </div>
-              <span class="service-tag">54-ФЗ под ключ</span>
+          <article class="turnkey-card">
+            <div class="pastel-icon pastel-icon--purple">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h3"/></svg>
             </div>
-            <h3 class="service-card__title">Торговое оборудование и онлайн-кассы</h3>
-            <p class="service-card__text">
-              Подбираем, подключаем к 1С и ставим на учёт кассы АТОЛ / ШТРИХ-М, 2D-сканеры, принтеры этикеток и электронные весы. Без срывов в кассовой зоне.
-            </p>
-            <ul class="service-list">
-              <li>Регистрация ККТ в ФНС, подключение ОФД и перепрошивка под ФФД 1.2</li>
-              <li>Настройка рабочего места кассира (РМК) в 1С</li>
-            </ul>
-            <div class="service-card__footer">
-              <div>
-                <span class="service-price-label">Настройка ККТ</span>
-                <strong class="service-price">от 4 500 ₽</strong>
-              </div>
-              <div class="service-card__actions">
-                <a href="/uslugi/oborudovanie/" class="btn btn--outline btn--sm">Подробнее</a>
-                <button type="button" class="btn btn--primary btn--sm" data-open-lead="Торговое оборудование и кассы">Подобрать кассу</button>
-              </div>
+            <h3>Онлайн-кассы 54-ФЗ и замена ФН</h3>
+            <p>Регистрация ККТ в ФНС и ОФД, замена ФН, прошивка под ФФД 1.2 и подключение к 1С:РМК. От 4 500 ₽.</p>
+            <div class="turnkey-card__foot">
+              <a href="/uslugi/oborudovanie/" class="link-arrow">подробнее →</a>
             </div>
           </article>
         </div>
+      </div>
+    </section>
 
-        <!-- Secondary Compact Cards -->
-        <div class="secondary-services">
-          <div class="secondary-card">
-            <div class="secondary-card__info">
-              <span class="secondary-card__kicker">Официальная поставка</span>
-              <h3>Лицензии 1С, Битрикс24 и Клеверенс по ценам вендора</h3>
-              <p>Подберём оптимальную редакцию без переплаты за лишние модули, оформим ИТС и электронную поставку за 1 день.</p>
+    <!-- 4. СЕРВИСЫ 1С И ИНТЕГРАЦИИ (с фильтрами) -->
+    <section class="section" id="services-catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">💊 Популярные сервисы 1С</span>
+            <h2 class="section-title">Сервисы 1С — по одному или комплексом</h2>
+            <p class="section-desc">Подключаем за 1 рабочий день, официальные цены вендора, поддержку оказываем штатно.</p>
+          </div>
+          <button type="button" class="btn btn--outline btn--sm" data-open-lead="Подбор сервисов 1С:ИТС">Подобрать пакет сервисов →</button>
+        </div>
+
+        <div class="case-filters svc-filters" role="tablist" aria-label="Фильтр сервисов 1С">
+          <button type="button" class="filter-btn is-active" data-svc-filter="all">Все сервисы</button>
+          <button type="button" class="filter-btn" data-svc-filter="otchetnost">Отчётность</button>
+          <button type="button" class="filter-btn" data-svc-filter="edo">ЭДО</button>
+          <button type="button" class="filter-btn" data-svc-filter="tsd">Склад и ТСД</button>
+          <button type="button" class="filter-btn" data-svc-filter="cloud">Облако</button>
+          <button type="button" class="filter-btn" data-svc-filter="crm">CRM и обмен</button>
+        </div>
+
+        <div class="four-col-grid" id="svcCatalogGrid">
+          <article class="svc-item" data-svc-cat="otchetnost">
+            <div class="svc-badge svc-badge--amber">1С</div>
+            <h3>1С-Отчётность</h3>
+            <p>Сдача отчётности в ФНС, СФР, Росстат и сверки с налоговой прямо из 1С.</p>
+            <div class="svc-item__foot">
+              <strong>по тарифу 1С</strong>
+              <button type="button" class="link-arrow" data-open-lead="Подключение 1С-Отчётность">Подключить →</button>
             </div>
-            <button type="button" class="btn btn--outline btn--sm" data-open-lead="Подбор лицензий 1С / Б24">Запросить счёт</button>
+          </article>
+
+          <article class="svc-item" data-svc-cat="edo">
+            <div class="svc-badge svc-badge--emerald">ЭДО</div>
+            <h3>1С-ЭДО + Честный ЗНАК</h3>
+            <p>Обмен УПД и накладными с контрагентами и автопередача кодов маркировки в 1С.</p>
+            <div class="svc-item__foot">
+              <strong>входит в ИТС ПРОФ</strong>
+              <button type="button" class="link-arrow" data-open-lead="Подключение 1С-ЭДО">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="otchetnost">
+            <div class="svc-badge svc-badge--blue">ИНН</div>
+            <h3>1С:Контрагент</h3>
+            <p>Автозаполнение реквизитов по ИНН и проверка благонадёжности поставщиков в 1 клик.</p>
+            <div class="svc-item__foot">
+              <strong>от 4 800 ₽/год</strong>
+              <button type="button" class="link-arrow" data-open-lead="Подключение 1С:Контрагент">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="cloud">
+            <div class="svc-badge svc-badge--blue">☁️</div>
+            <h3>1С:Фреш (облачная 1С)</h3>
+            <p>Работайте в 1С из любой точки без своего сервера. Автообновления и резервные копии.</p>
+            <div class="svc-item__foot">
+              <strong>от 1 560 ₽/мес</strong>
+              <button type="button" class="link-arrow" data-open-lead="Подключение 1С:Фреш">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="tsd">
+            <div class="svc-badge svc-badge--emerald">ТСД</div>
+            <h3>Клеверенс: Склад 15</h3>
+            <p>Приёмка, сборка заказов и инвентаризация по штрихкодам и DataMatrix с интеграцией в 1С.</p>
+            <div class="svc-item__foot">
+              <strong>от 24 000 ₽</strong>
+              <button type="button" class="link-arrow" data-open-lead="Лицензия Клеверенс Склад 15">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="tsd">
+            <div class="svc-badge svc-badge--amber">DM</div>
+            <h3>DataMobile + Маркировка</h3>
+            <p>Программное обеспечение для ТСД под 1С с полной поддержкой Честного ЗНАКа и ордерного склада.</p>
+            <div class="svc-item__foot">
+              <strong>от 11 900 ₽</strong>
+              <button type="button" class="link-arrow" data-open-lead="Лицензия DataMobile">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="cloud">
+            <div class="svc-badge svc-badge--purple">💬</div>
+            <h3>1С-Коннект и линия ИТС</h3>
+            <p>Прямой чат и удалённое подключение инженера Манасофт к вашей базе за пару кликов.</p>
+            <div class="svc-item__foot">
+              <strong>в договоре ИТС</strong>
+              <button type="button" class="link-arrow" data-open-lead="Подключение 1С-Коннект">Подключить →</button>
+            </div>
+          </article>
+
+          <article class="svc-item" data-svc-cat="crm">
+            <div class="svc-badge svc-badge--blue">Б24</div>
+            <h3>Обмен 1С ↔ Битрикс24</h3>
+            <p>Синхронизация заказов, счетов, оплат и остатков между CRM и вашей базой 1С.</p>
+            <div class="svc-item__foot">
+              <strong>от 18 000 ₽</strong>
+              <button type="button" class="link-arrow" data-open-lead="Настройка обмена 1С и Б24">Подключить →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ОБОРУДОВАНИЕ: КАССЫ, СКАНЕРЫ, ТСД (4 карточки с полосатой шапкой и зелёным статусом) -->
+    <section class="section section--muted" id="hardware">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">📦 Торговое оборудование</span>
+            <h2 class="section-title">Кассы, сканеры и терминалы сбора данных</h2>
+            <p class="section-desc">Подбираем совместимые с 1С модели, регистрируем в ФНС и настраиваем под 54-ФЗ.</p>
+          </div>
+          <a href="/uslugi/oborudovanie/" class="btn btn--outline btn--sm">Подбор оборудования →</a>
+        </div>
+
+        <div class="four-col-grid">
+          <article class="hw-card">
+            <div class="hw-card__top">
+              <span class="hw-stock">В НАЛИЧИИ · ПОД 54-ФЗ</span>
+              <svg width="88" height="72" viewBox="0 0 88 72" fill="none" aria-hidden="true">
+                <rect x="20" y="6" width="48" height="22" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+                <rect x="12" y="24" width="64" height="40" rx="10" fill="#0F172A"/>
+                <rect x="20" y="32" width="48" height="16" rx="4" fill="#1E293B"/>
+                <circle cx="62" cy="40" r="3" fill="#10B981"/>
+              </svg>
+            </div>
+            <div class="hw-card__body">
+              <span class="hw-kicker">ФИСКАЛЬНЫЙ РЕГИСТРАТОР</span>
+              <h3>АТОЛ 30Ф (ФФД 1.2) для розницы и офисов</h3>
+              <div class="hw-card__foot">
+                <div>
+                  <strong>от 18 900 ₽</strong>
+                  <small>БЕЗ ФН / С ФН 15 И 36 МЕС</small>
+                </div>
+                <button type="button" class="hw-go" data-open-lead="Заказ: АТОЛ 30Ф (ФФД 1.2)" aria-label="Запросить счёт на АТОЛ 30Ф">→</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-card__top">
+              <span class="hw-stock">ДОСТУПНО К ЗАКАЗУ</span>
+              <svg width="88" height="72" viewBox="0 0 88 72" fill="none" aria-hidden="true">
+                <rect x="24" y="54" width="40" height="8" rx="4" fill="#94A3B8"/>
+                <path d="M41 54 L44 30 H49 L46 54 Z" fill="#64748B"/>
+                <path d="M26 14 H58 L52 34 H32 Z" fill="#0F172A"/>
+                <path d="M16 24 L28 18 V30 Z" fill="#3B82F6" opacity="0.45"/>
+              </svg>
+            </div>
+            <div class="hw-card__body">
+              <span class="hw-kicker">2D-СКАНЕР МАРКИРОВКИ</span>
+              <h3>2D-сканер штрихкодов (DataMatrix / Честный ЗНАК)</h3>
+              <div class="hw-card__foot">
+                <div>
+                  <strong>от 5 400 ₽</strong>
+                  <small>ПРОВОДНОЙ И БЕСПРОВОДНОЙ</small>
+                </div>
+                <button type="button" class="hw-go" data-open-lead="Заказ: 2D-сканер для маркировки" aria-label="Запросить счёт на 2D-сканер">→</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-card__top">
+              <span class="hw-stock">СКЛАД И 1С · ANDROID</span>
+              <svg width="88" height="72" viewBox="0 0 88 72" fill="none" aria-hidden="true">
+                <rect x="26" y="6" width="36" height="60" rx="8" fill="#0F172A"/>
+                <rect x="31" y="12" width="26" height="28" rx="4" fill="#1E293B"/>
+                <rect x="34" y="16" width="20" height="6" rx="2" fill="#10B981"/>
+                <circle cx="44" cy="48" r="4" fill="#FFB800"/>
+              </svg>
+            </div>
+            <div class="hw-card__body">
+              <span class="hw-kicker">ТЕРМИНАЛ СБОРА ДАННЫХ</span>
+              <h3>ТСД Urovo / АТОЛ Smart для работы с Клеверенс</h3>
+              <div class="hw-card__foot">
+                <div>
+                  <strong>от 29 500 ₽</strong>
+                  <small>НАСТРОИМ ПОД ВАШУ БАЗУ 1С</small>
+                </div>
+                <button type="button" class="hw-go" data-open-lead="Заказ: ТСД для склада" aria-label="Запросить счёт на ТСД">→</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="hw-card">
+            <div class="hw-card__top">
+              <span class="hw-stock">ПЕЧАТЬ ЭТИКЕТОК</span>
+              <svg width="88" height="72" viewBox="0 0 88 72" fill="none" aria-hidden="true">
+                <rect x="16" y="18" width="56" height="38" rx="8" fill="#1E293B"/>
+                <rect x="28" y="42" width="32" height="20" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+                <rect x="33" y="47" width="22" height="3" fill="#0F172A"/>
+                <rect x="33" y="53" width="14" height="3" fill="#64748B"/>
+              </svg>
+            </div>
+            <div class="hw-card__body">
+              <span class="hw-kicker">ТЕРМОПРИНТЕР 1С</span>
+              <h3>Принтер этикеток и ценников для склада и WB / Ozon</h3>
+              <div class="hw-card__foot">
+                <div>
+                  <strong>от 14 800 ₽</strong>
+                  <small>ШАБЛОНЫ ЭТИКЕТОК В ПОДАРОК</small>
+                </div>
+                <button type="button" class="hw-go" data-open-lead="Заказ: Принтер этикеток" aria-label="Запросить счёт на принтер этикеток">→</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. БАЗА ЗНАНИЙ (3 практические инструкции) -->
+    <section class="section" id="kb">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">📚 База знаний Манасофт</span>
+            <h2 class="section-title">Бесплатные чек-листы и инструкции</h2>
+            <p class="section-desc">Практические памятки для бухгалтеров, руководителей и кладовщиков — открываются сразу в 1 клик.</p>
+          </div>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="kb-card">
+            <div class="kb-card__top">
+              <div class="pastel-icon pastel-icon--blue">📘</div>
+              <div>
+                <span class="kb-label">ЧЕК-ЛИСТ</span>
+                <small>МАРКИРОВКА И 54-ФЗ</small>
+              </div>
+            </div>
+            <h3>Как подготовить кассу и 1С к разрешительному режиму</h3>
+            <p>5 шагов проверки перед сменой: прошивка ККТ, драйверы, токен Честного ЗНАКа и офлайн-модуль.</p>
+            <div class="kb-card__foot">
+              <button type="button" class="link-arrow" data-open-article="kb-1">открыть инструкцию →</button>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div class="kb-card__top">
+              <div class="pastel-icon pastel-icon--emerald">📦</div>
+              <div>
+                <span class="kb-label">ПАМЯТКА</span>
+                <small>СКЛАД И ТСД</small>
+              </div>
+            </div>
+            <h3>Запуск адресного хранения в 1С без остановки отгрузок</h3>
+            <p>Как разметить стеллажи, обучить кладовщиков за 2 часа и пересчитать остатки через ТСД без простоев.</p>
+            <div class="kb-card__foot">
+              <button type="button" class="link-arrow" data-open-article="kb-2">открыть инструкцию →</button>
+            </div>
+          </article>
+
+          <article class="kb-card">
+            <div class="kb-card__top">
+              <div class="pastel-icon pastel-icon--amber">🔗</div>
+              <div>
+                <span class="kb-label">ГАЙД</span>
+                <small>БИТРИКС24 + 1С</small>
+              </div>
+            </div>
+            <h3>Сквозная воронка: заявка с Директа → Б24 → счёт в 1С</h3>
+            <p>Какие поля нужно передавать из сайта в CRM и как настроить авторезервирование товара в учётной базе.</p>
+            <div class="kb-card__foot">
+              <button type="button" class="link-arrow" data-open-article="kb-3">открыть инструкцию →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ТАРИФЫ СОПРОВОЖДЕНИЯ (в стиле договорных карт-рецептов) + Калькулятор -->
+    <section class="section section--muted" id="tariffs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">📋 Сопровождение 1С</span>
+            <h2 class="section-title">Тарифы поддержки и SLA без скрытых доплат</h2>
+            <p class="section-desc">Обновления, консультации, резервные копии и доработки — в одном прозрачном договоре. Разовая ставка: 3 500 ₽/час.</p>
+          </div>
+        </div>
+
+        <div class="pricing-grid rx-tariffs">
+          <div class="price-card rx-card">
+            <div class="rx-card__head">
+              <span>Договор · Базовый</span>
+              <span class="rx-code">SLA 60 МИН</span>
+            </div>
+            <h3 class="price-card__title">МАНАСОФТ СТАРТ</h3>
+            <div class="price-card__price">от 9 900 ₽<span>/ мес</span></div>
+            <p class="price-card__desc">Для небольших компаний с типовыми базами 1С:БП или 1С:УНФ.</p>
+            <ul class="rx-list">
+              <li>Линия консультаций в 1С-Коннект и Telegram</li>
+              <li>Обновление типовых конфигураций 1С</li>
+              <li>2 часа работ инженера включены в месяц</li>
+              <li>Настройка 1С-Отчётности и 1С-ЭДО</li>
+              <li>Ежедневный контроль резервного копирования</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-lead="Тариф: Манасофт Старт (9 900 ₽/мес)">Начать со СТАРТ →</button>
           </div>
 
-          <div class="secondary-card">
-            <div class="secondary-card__info">
-              <span class="secondary-card__kicker">Веб-разработка и интеграция</span>
-              <h3>B2B-порталы и сайты с живым обменом остатками из 1С</h3>
-              <p>Современные быстрые посадочные под Яндекс Директ и личные кабинеты оптовиков на современном стеке или чистом 1С-Битрикс.</p>
+          <div class="price-card rx-card price-card--highlight">
+            <div class="price-card__badge">ПОПУЛЯРНЫЙ</div>
+            <div class="rx-card__head">
+              <span>Договор · Проф</span>
+              <span class="rx-code">SLA 15 МИН</span>
             </div>
-            <button type="button" class="btn btn--outline btn--sm" data-open-lead="Разработка сайта / B2B-портала">Обсудить сайт</button>
+            <h3 class="price-card__title">МАНАСОФТ ПРОФ</h3>
+            <div class="price-card__price">от 19 900 ₽<span>/ мес</span></div>
+            <p class="price-card__desc">Для торговых и складских компаний с доработками и интеграциями.</p>
+            <ul class="rx-list">
+              <li>Реакция на критичные инциденты — до 15 минут</li>
+              <li>Обновление нетиповых баз и расширений (.cfe)</li>
+              <li>6 часов доработок и консультаций включено</li>
+              <li>Контроль обменов 1С ↔ сайт / маркетплейсы / Б24</li>
+              <li>Поддержка ККТ 54-ФЗ и ТСД / Клеверенс</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--full" data-open-lead="Тариф: Манасофт Проф (19 900 ₽/мес)">Выбрать ПРОФ →</button>
+          </div>
+
+          <div class="price-card rx-card">
+            <div class="rx-card__head">
+              <span>Договор · Бизнес</span>
+              <span class="rx-code">ВЫДЕЛЕННАЯ КОМАНДА</span>
+            </div>
+            <h3 class="price-card__title">МАНАСОФТ БИЗНЕС</h3>
+            <div class="price-card__price">от 34 900 ₽<span>/ мес</span></div>
+            <p class="price-card__desc">Для компаний с несколькими базами 1С, складами и активным развитием.</p>
+            <ul class="rx-list">
+              <li>Персональный архитектор 1С и менеджер проекта</li>
+              <li>12+ часов разработки и оптимизации в пакете</li>
+              <li>Аудит производительности SQL / 1С-сервера</li>
+              <li>Сквозная поддержка связки 1С + Битрикс24 + ТСД</li>
+              <li>Приоритетный выезд по СПб и Пскову</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-lead="Тариф: Манасофт Бизнес (34 900 ₽/мес)">Обсудить БИЗНЕС →</button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive 4-Step Calculator Section -->
+    <!-- Интерактивный калькулятор сметы проекта -->
     <section class="section section--dark" id="calculator">
       <div class="container">
         <div class="calc-layout">
           <div class="calc-intro">
-            <span class="section-kicker section-kicker--light">Экспресс-оценка бюджета</span>
-            <h2 class="section-title section-title--light">Узнайте бюджет и срок запуска за 4 шага</h2>
+            <span class="section-kicker section-kicker--light">Экспресс-оценка проекта</span>
+            <h2 class="section-title section-title--light">Рассчитайте бюджет внедрения за 4 шага</h2>
             <p class="section-desc section-desc--light">
-              Ответьте на 3 коротких вопроса — система сразу покажет вилку стоимости и сроков, а детальная смета уйдёт напрямую инженеру в Битрикс24 (без капчи и обязательного Email).
+              Если нужна не подписка, а разовое внедрение 1С, склада на ТСД, Битрикс24 или касс — выберите параметры и получите ориентировочную смету сразу на экране.
             </p>
             <div class="calc-guarantees">
               <div class="calc-guarantee">
                 <strong>0% навязчивости</strong>
-                <span>Отправим расчёт в Telegram или WhatsApp, если не хотите звонка</span>
+                <span>Отправим детальную смету в Telegram или WhatsApp без лишних звонков</span>
               </div>
               <div class="calc-guarantee">
-                <strong>Ответ за 15 минут</strong>
-                <span>Заявка сразу попадает профильному 1С-архитектору с полным контекстом</span>
+                <strong>Прямая отправка в Битрикс24</strong>
+                <span>Заявка сразу попадает инженеру вместе с параметрами расчёта</span>
               </div>
             </div>
           </div>
@@ -450,95 +699,43 @@
               </div>
             </div>
 
-            <!-- Step 1 -->
             <div class="calc-step is-active" data-step="1">
               <h3 class="calc-step__title">Что нужно автоматизировать в первую очередь?</h3>
               <div class="calc-options">
-                <button type="button" class="calc-option is-selected" data-field="direction" data-value="1c" data-label="Внедрение / доработка 1С">
-                  <strong>1С:Предприятие</strong>
-                  <span>Внедрение, доработка, перенос баз, сопровождение</span>
-                </button>
-                <button type="button" class="calc-option" data-field="direction" data-value="tsd" data-label="Автоматизация склада и ТСД">
-                  <strong>Склад, ТСД и маркировка</strong>
-                  <span>Клеверенс, DataMobile, адресное хранение, Честный ЗНАК</span>
-                </button>
-                <button type="button" class="calc-option" data-field="direction" data-value="b24" data-label="Битрикс24 CRM + обмен с 1С">
-                  <strong>Битрикс24 CRM и интеграции</strong>
-                  <span>Воронки продаж, телефония, обмен с 1С и сайтом</span>
-                </button>
-                <button type="button" class="calc-option" data-field="direction" data-value="kkt" data-label="Торговое оборудование и кассы">
-                  <strong>Оборудование и 54-ФЗ</strong>
-                  <span>Онлайн-кассы, сканеры, ТСД, регистрация в ФНС</span>
-                </button>
+                <button type="button" class="calc-option is-selected" data-field="direction" data-value="1c" data-label="Внедрение / доработка 1С"><strong>1С:Предприятие</strong><span>Внедрение, доработка, перенос баз, сопровождение</span></button>
+                <button type="button" class="calc-option" data-field="direction" data-value="tsd" data-label="Автоматизация склада и ТСД"><strong>Склад, ТСД и маркировка</strong><span>Клеверенс, DataMobile, адресное хранение, Честный ЗНАК</span></button>
+                <button type="button" class="calc-option" data-field="direction" data-value="b24" data-label="Битрикс24 CRM + обмен с 1С"><strong>Битрикс24 CRM и интеграции</strong><span>Воронки продаж, телефония, обмен с 1С и сайтом</span></button>
+                <button type="button" class="calc-option" data-field="direction" data-value="kkt" data-label="Торговое оборудование и кассы"><strong>Оборудование и 54-ФЗ</strong><span>Онлайн-кассы, сканеры, ТСД, регистрация в ФНС</span></button>
               </div>
-              <div class="calc-nav">
-                <span></span>
-                <button type="button" class="btn btn--primary" data-calc-next="2">Далее →</button>
-              </div>
+              <div class="calc-nav"><span></span><button type="button" class="btn btn--primary" data-calc-next="2">Далее →</button></div>
             </div>
 
-            <!-- Step 2 -->
             <div class="calc-step" data-step="2">
               <h3 class="calc-step__title">Сколько сотрудников будет работать в системе?</h3>
               <div class="calc-options">
-                <button type="button" class="calc-option is-selected" data-field="scale" data-value="s" data-label="до 5 пользователей">
-                  <strong>До 5 человек</strong>
-                  <span>Малый бизнес, 1 офис или 1 торговая точка</span>
-                </button>
-                <button type="button" class="calc-option" data-field="scale" data-value="m" data-label="6–20 пользователей">
-                  <strong>6–20 человек</strong>
-                  <span>Растущая компания, 1–2 склада или отдела продаж</span>
-                </button>
-                <button type="button" class="calc-option" data-field="scale" data-value="l" data-label="21–50 пользователей">
-                  <strong>21–50 человек</strong>
-                  <span>Средний бизнес, несколько подразделений и интеграций</span>
-                </button>
-                <button type="button" class="calc-option" data-field="scale" data-value="xl" data-label="50+ пользователей и филиалы">
-                  <strong>50+ человек и филиалы</strong>
-                  <span>Распределённая сеть, высокие нагрузки, ERP / SLA</span>
-                </button>
+                <button type="button" class="calc-option is-selected" data-field="scale" data-value="s" data-label="до 5 пользователей"><strong>До 5 человек</strong><span>Малый бизнес, 1 офис или 1 торговая точка</span></button>
+                <button type="button" class="calc-option" data-field="scale" data-value="m" data-label="6–20 пользователей"><strong>6–20 человек</strong><span>Растущая компания, 1–2 склада или отдела продаж</span></button>
+                <button type="button" class="calc-option" data-field="scale" data-value="l" data-label="21–50 пользователей"><strong>21–50 человек</strong><span>Средний бизнес, несколько подразделений и интеграций</span></button>
+                <button type="button" class="calc-option" data-field="scale" data-value="xl" data-label="50+ пользователей и филиалы"><strong>50+ человек и филиалы</strong><span>Распределённая сеть, высокие нагрузки, ERP / SLA</span></button>
               </div>
-              <div class="calc-nav">
-                <button type="button" class="btn btn--ghost-light" data-calc-prev="1">← Назад</button>
-                <button type="button" class="btn btn--primary" data-calc-next="3">Далее →</button>
-              </div>
+              <div class="calc-nav"><button type="button" class="btn btn--ghost-light" data-calc-prev="1">← Назад</button><button type="button" class="btn btn--primary" data-calc-next="3">Далее →</button></div>
             </div>
 
-            <!-- Step 3 -->
             <div class="calc-step" data-step="3">
               <h3 class="calc-step__title">Какая ситуация на проекте сейчас?</h3>
               <div class="calc-options calc-options--3">
-                <button type="button" class="calc-option is-selected" data-field="stage" data-value="new" data-label="Запуск с нуля">
-                  <strong>Запуск с нуля</strong>
-                  <span>Нужно подобрать конфигурацию, лицензии и настроить процессы</span>
-                </button>
-                <button type="button" class="calc-option" data-field="stage" data-value="upgrade" data-label="Доработка и интеграция">
-                  <strong>Есть база, нужна доработка</strong>
-                  <span>1С или CRM уже работают, требуется обмен, отчёты или апгрейд</span>
-                </button>
-                <button type="button" class="calc-option" data-field="stage" data-value="sla" data-label="Срочная помощь / SLA">
-                  <strong>Нужен подрядчик на поддержку</strong>
-                  <span>Текущий специалист не справляется, нужны стабильность и SLA</span>
-                </button>
+                <button type="button" class="calc-option is-selected" data-field="stage" data-value="new" data-label="Запуск с нуля"><strong>Запуск с нуля</strong><span>Нужно подобрать конфигурацию, лицензии и настроить процессы</span></button>
+                <button type="button" class="calc-option" data-field="stage" data-value="upgrade" data-label="Доработка и интеграция"><strong>Есть база, нужна доработка</strong><span>1С или CRM уже работают, требуется обмен, отчёты или апгрейд</span></button>
+                <button type="button" class="calc-option" data-field="stage" data-value="sla" data-label="Срочная помощь / SLA"><strong>Нужен подрядчик на поддержку</strong><span>Текущий специалист не справляется, нужны стабильность и SLA</span></button>
               </div>
-              <div class="calc-nav">
-                <button type="button" class="btn btn--ghost-light" data-calc-prev="2">← Назад</button>
-                <button type="button" class="btn btn--primary" data-calc-next="4">Показать расчёт →</button>
-              </div>
+              <div class="calc-nav"><button type="button" class="btn btn--ghost-light" data-calc-prev="2">← Назад</button><button type="button" class="btn btn--primary" data-calc-next="4">Показать расчёт →</button></div>
             </div>
 
-            <!-- Step 4 -->
             <div class="calc-step" data-step="4">
               <div class="calc-estimate-box">
                 <div class="calc-estimate-box__row">
-                  <div>
-                    <span class="calc-estimate-label">Ориентировочный бюджет:</span>
-                    <strong class="calc-estimate-value" id="calcPriceResult">от 45 000 до 85 000 ₽</strong>
-                  </div>
-                  <div>
-                    <span class="calc-estimate-label">Срок запуска:</span>
-                    <strong class="calc-estimate-value" id="calcTimeResult">7–14 рабочих дней</strong>
-                  </div>
+                  <div><span class="calc-estimate-label">Ориентировочный бюджет:</span><strong class="calc-estimate-value" id="calcPriceResult">от 45 000 до 85 000 ₽</strong></div>
+                  <div><span class="calc-estimate-label">Срок запуска:</span><strong class="calc-estimate-value" id="calcTimeResult">7–14 рабочих дней</strong></div>
                 </div>
                 <p class="calc-estimate-summary" id="calcSummaryText">1С:Предприятие • 6–20 пользователей • Запуск с нуля</p>
               </div>
@@ -546,14 +743,8 @@
               <form class="calc-form" id="calcLeadForm" data-lead-form data-source="Калькулятор стоимости">
                 <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
                 <div class="form-row">
-                  <div class="form-field">
-                    <label for="calcName">Ваше имя</label>
-                    <input type="text" id="calcName" name="name" placeholder="Например, Алексей">
-                  </div>
-                  <div class="form-field">
-                    <label for="calcPhone">Телефон *</label>
-                    <input type="tel" id="calcPhone" name="phone" placeholder="+7 (999) 123-45-67" required>
-                  </div>
+                  <div class="form-field"><label for="calcName">Ваше имя</label><input type="text" id="calcName" name="name" placeholder="Например, Алексей"></div>
+                  <div class="form-field"><label for="calcPhone">Телефон *</label><input type="tel" id="calcPhone" name="phone" placeholder="+7 (999) 123-45-67" required></div>
                 </div>
                 <div class="channel-picker">
                   <span class="channel-picker__label">Куда отправить подробную смету?</span>
@@ -563,14 +754,8 @@
                     <label class="channel-chip"><input type="radio" name="channel" value="Звонок"><span>Звонок</span></label>
                   </div>
                 </div>
-                <label class="consent-check consent-check--dark">
-                  <input type="checkbox" name="consent" checked required>
-                  <span>Согласен с обработкой персональных данных</span>
-                </label>
-                <div class="calc-nav">
-                  <button type="button" class="btn btn--ghost-light" data-calc-prev="3">← Изменить</button>
-                  <button type="submit" class="btn btn--primary btn--lg">Получить смету в Б24</button>
-                </div>
+                <label class="consent-check consent-check--dark"><input type="checkbox" name="consent" checked required><span>Согласен с обработкой персональных данных</span></label>
+                <div class="calc-nav"><button type="button" class="btn btn--ghost-light" data-calc-prev="3">← Изменить</button><button type="submit" class="btn btn--primary btn--lg">Получить смету в Б24</button></div>
               </form>
             </div>
           </div>
@@ -578,319 +763,164 @@
       </div>
     </section>
 
-    <!-- Structured Case Studies -->
-    <section class="section" id="cases">
+    <!-- 8. СКОРАЯ ПОМОЩЬ 1С (Тёмный блок доверия с цифрами SLA) -->
+    <section class="section">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Практика внедрений</span>
-            <h2 class="section-title">Кейсы в формате «Задача → Решение → Результат»</h2>
-          </div>
-          <div class="case-filters" role="tablist" aria-label="Фильтр кейсов">
-            <button type="button" class="filter-btn is-active" data-case-filter="all">Все проекты</button>
-            <button type="button" class="filter-btn" data-case-filter="1c">1С</button>
-            <button type="button" class="filter-btn" data-case-filter="tsd">Склад и ТСД</button>
-            <button type="button" class="filter-btn" data-case-filter="b24">Битрикс24</button>
-          </div>
-        </div>
-
-        <div class="cases-grid" id="casesGrid">
-          <article class="case-card" data-category="tsd 1c">
-            <div class="case-card__meta">
-              <span class="case-badge">Склад + 1С:УТ 11</span>
-              <span class="case-sample-tag">Типовой кейс</span>
+        <div class="emergency-banner">
+          <div class="emergency-banner__left">
+            <span class="emergency-pill">⚡ Скорая помощь 1С и касс</span>
+            <h2>Большинство срочных вопросов <span class="marker-pill marker-pill--dark">закрываем в день обращения</span></h2>
+            <p>Помогаем, когда встала касса, не уходит отчёт, пропали остатки на складе или сломался обмен с сайтом. Работаем в Санкт-Петербурге, Пскове и удалённо по всей РФ.</p>
+            <div class="emergency-banner__ctas">
+              <button type="button" class="btn btn--primary btn--lg" data-open-lead="Срочная помощь 1С / Касса">Открыть заявку →</button>
+              <a href="tel:+79215666871" class="btn btn--ghost-light btn--lg">+7 (921) 566-68-71</a>
             </div>
-            <h3 class="case-card__title">Оптовый дистрибьютор запчастей (СПб, 18 000 SKU)</h3>
-            <div class="case-card__kpi">
-              <div><strong>−68%</strong><span>ошибок при сборке</span></div>
-              <div><strong>2,4×</strong><span>быстрее приёмка</span></div>
-            </div>
-            <p class="case-card__desc">
-              <strong>Задача:</strong> ручная сборка по бумажным накладным и расхождения остатков. <strong>Решение:</strong> адресный склад в 1С:УТ + ТСД на Клеверенс.
-            </p>
-            <button type="button" class="case-card__link" data-open-case="0">Смотреть разбор кейса →</button>
-          </article>
-
-          <article class="case-card" data-category="b24 1c">
-            <div class="case-card__meta">
-              <span class="case-badge case-badge--blue">Битрикс24 + 1С:УНФ</span>
-              <span class="case-sample-tag">Типовой кейс</span>
-            </div>
-            <h3 class="case-card__title">Производственно-торговая компания (B2B-продажи)</h3>
-            <div class="case-card__kpi">
-              <div><strong>+34%</strong><span>конверсия в оплату</span></div>
-              <div><strong>4 мин</strong><span>выставление счёта</span></div>
-            </div>
-            <p class="case-card__desc">
-              <strong>Задача:</strong> заявки из рекламы терялись в почте, счета делали вручную. <strong>Решение:</strong> сквозная воронка Б24 + обмен заказами с 1С.
-            </p>
-            <button type="button" class="case-card__link" data-open-case="1">Смотреть разбор кейса →</button>
-          </article>
-
-          <article class="case-card" data-category="1c">
-            <div class="case-card__meta">
-              <span class="case-badge case-badge--amber">1С:Розница + 54-ФЗ</span>
-              <span class="case-sample-tag">Типовой кейс</span>
-            </div>
-            <h3 class="case-card__title">Сеть розничных магазинов в СПб и Пскове (7 точек)</h3>
-            <div class="case-card__kpi">
-              <div><strong>100%</strong><span>чеков по Честному ЗНАКу</span></div>
-              <div><strong>12 дней</strong><span>перевод всех точек</span></div>
-            </div>
-            <p class="case-card__desc">
-              <strong>Задача:</strong> устаревшие кассы и сбои маркировки. <strong>Решение:</strong> обновление до ФФД 1.2, настройка РМК и единая база 1С.
-            </p>
-            <button type="button" class="case-card__link" data-open-case="2">Смотреть разбор кейса →</button>
-          </article>
-
-          <article class="case-card" data-category="b24 tsd">
-            <div class="case-card__meta">
-              <span class="case-badge">Битрикс24 + Склад</span>
-              <span class="case-sample-tag">Типовой кейс</span>
-            </div>
-            <h3 class="case-card__title">Интернет-магазин с собственной доставкой</h3>
-            <div class="case-card__kpi">
-              <div><strong>−40%</strong><span>ручного труда менеджеров</span></div>
-              <div><strong>15 мин</strong><span>реакция по SLA</span></div>
-            </div>
-            <p class="case-card__desc">
-              <strong>Задача:</strong> сайт не знал реальных остатков на складе. <strong>Решение:</strong> онлайн-резервирование в 1С + статусы доставки в Б24.
-            </p>
-            <button type="button" class="case-card__link" data-open-case="3">Смотреть разбор кейса →</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Transparent Pricing -->
-    <section class="section section--muted" id="pricing">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="section-kicker">Прозрачные тарифы</span>
-            <h2 class="section-title">Понятная стоимость без скрытых доплат</h2>
-          </div>
-          <p class="section-desc">
-            Единая ставка без путаницы в цифрах. Перед началом работ фиксируем оценку часов в техническом задании.
-          </p>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="price-card">
-            <span class="price-card__type">Точечные задачи</span>
-            <h3 class="price-card__title">Разовая доработка 1С и консультации</h3>
-            <div class="price-card__price">3 500 ₽<span>/ час</span></div>
-            <p class="price-card__desc">Когда нужно быстро закрыть ошибку, настроить отчёт, обмен или подключить кассу.</p>
-            <ul class="price-card__list">
-              <li>Оценка задачи до старта работ</li>
-              <li>Отчёт по затраченным минутам</li>
-              <li>Гарантия на выполненные доработки</li>
-            </ul>
-            <button type="button" class="btn btn--outline btn--full" data-open-lead="Тариф: Разовая задача (3 500 ₽/час)">Заказать задачу</button>
           </div>
 
-          <div class="price-card price-card--highlight">
-            <div class="price-card__badge">Выбор B2B-клиентов</div>
-            <span class="price-card__type">Регулярная поддержка</span>
-            <h3 class="price-card__title">Сопровождение по договору SLA</h3>
-            <div class="price-card__price">от 19 900 ₽<span>/ мес</span></div>
-            <p class="price-card__desc">Выделенный специалист и приоритетная линия поддержки для стабильной работы учёта и CRM.</p>
-            <ul class="price-card__list">
-              <li>Реакция на критичные инциденты — до 15 минут</li>
-              <li>Обновление нетиповых баз 1С и резервное копирование</li>
-              <li>Пакет часов на доработки по сниженной ставке</li>
-            </ul>
-            <button type="button" class="btn btn--primary btn--full" data-open-lead="Тариф: Сопровождение SLA">Выбрать SLA</button>
-          </div>
-
-          <div class="price-card">
-            <span class="price-card__type">Проектный запуск</span>
-            <h3 class="price-card__title">Внедрение 1С, склада или Битрикс24</h3>
-            <div class="price-card__price">от 49 000 ₽<span>/ проект</span></div>
-            <p class="price-card__desc">Полный цикл под ключ: обследование процессов, настройка системы, перенос данных и обучение команды.</p>
-            <ul class="price-card__list">
-              <li>Фиксированный бюджет и календарный план</li>
-              <li>Этапная сдача работ по актам</li>
-              <li>30 дней авторского надзора после запуска</li>
-            </ul>
-            <button type="button" class="btn btn--outline btn--full" data-open-lead="Тариф: Внедрение под ключ">Рассчитать внедрение</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Yandex Direct + Bitrix24 Architecture -->
-    <section class="section" id="architecture">
-      <div class="container">
-        <div class="arch-box">
-          <div class="arch-box__head">
-            <div>
-              <span class="section-kicker">Почему этот сайт даёт высокую конверсию</span>
-              <h2 class="section-title">Архитектура под Яндекс Директ и безотказный приём заявок в Битрикс24</h2>
-              <p class="section-desc">
-                Вместо тяжёлого шаблона 2019 года и падающих форм на <code>bitrix24site.ru</code> (ошибка 502) — быстрая связка с прямой передачей лидов по REST API и защитой от потери каждого клика.
-              </p>
+          <div class="emergency-metrics">
+            <div class="em-card">
+              <strong>от 15 мин</strong>
+              <span>реакция инженера по SLA</span>
             </div>
-            <button type="button" class="btn btn--dark" id="openInspectorBtn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
-              Инспектор заявок Б24
-            </button>
-          </div>
-
-          <div class="arch-pipeline">
-            <div class="arch-step">
-              <span class="arch-step__num">01</span>
-              <h3>Яндекс Директ (UTM)</h3>
-              <p>Сайт считывает <code>utm_campaign</code> и подстраивает заголовок и оффер первого экрана под запрос клиента (1С, Склад, Б24 или ККТ).</p>
+            <div class="em-card">
+              <strong>354+</strong>
+              <span>проектов внедрения 1С и склада</span>
             </div>
-            <div class="arch-step">
-              <span class="arch-step__num">02</span>
-              <h3>Захват без барьеров</h3>
-              <p>Никакой графической CAPTCHA и обязательного Email. Квиз + телефон/Telegram/WhatsApp на 1-м экране и в мобильной панели.</p>
+            <div class="em-card">
+              <strong>1 138+</strong>
+              <span>доработок и обменов выполнено</span>
             </div>
-            <div class="arch-step">
-              <span class="arch-step__num">03</span>
-              <h3>Webhook → Битрикс24 + резерв</h3>
-              <p>Серверный обработчик вызывает <code>crm.lead.add</code> в Б24. Если портал Б24 недоступен (502/таймаут), лид мгновенно дублируется в Telegram.</p>
-            </div>
-            <div class="arch-step">
-              <span class="arch-step__num">04</span>
-              <h3>Яндекс Метрика и оффлайн-цели</h3>
-              <p>Автоматическая отправка событий <code>reachGoal</code> и передача <code>ClientID</code> в сделку Б24 для оптимизации Директа по оплатам.</p>
+            <div class="em-card">
+              <strong>746+</strong>
+              <span>компаний работали с Манасофт</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Workflow + Inline Lead + Real Offices -->
-    <section class="section section--muted" id="contacts">
+    <!-- 9. ЯРКИЙ БАННЕР КОНСУЛЬТАЦИИ ЗА 2 МИНУТЫ + ФОРМА ПРИЁМА -->
+    <section class="section section--tight-top" id="contacts">
       <div class="container">
-        <div class="workflow-strip">
-          <div class="wf-item"><span>01</span><strong>Аудит задачи</strong><p>Разбираем процессы за 30 минут без «воды»</p></div>
-          <div class="wf-item"><span>02</span><strong>Смета и договор</strong><p>Фиксируем бюджет, сроки и SLA</p></div>
-          <div class="wf-item"><span>03</span><strong>Внедрение</strong><p>Настраиваем, интегрируем и обучаем персонал</p></div>
-          <div class="wf-item"><span>04</span><strong>Поддержка</strong><p>Сопровождаем и развиваем систему дальше</p></div>
-        </div>
+        <div class="consult-banner">
+          <div class="consult-banner__left">
+            <span class="consult-pill">✉ Консультация за 2 минуты</span>
+            <h2>Не уверены, что нужно? Опишите задачу — инженер ответит лично.</h2>
+            <p>Не навязываем подписку — сначала разбираемся, что у вас болит. Бесплатно, без долгих презентаций и холодных обзвонов.</p>
+            <div class="consult-banner__channels">
+              <a href="tel:+79215666871" class="consult-btn">+7 (921) 566-68-71</a>
+              <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="consult-btn">Telegram</a>
+              <a href="https://wa.me/79215666871" target="_blank" rel="noopener noreferrer" class="consult-btn">WhatsApp</a>
+            </div>
+          </div>
 
-        <div class="contacts-grid">
-          <div class="inline-lead-card">
-            <span class="section-kicker">Быстрая консультация</span>
-            <h2 class="inline-lead-card__title">Оставьте телефон — предложим решение вашей задачи сегодня</h2>
-            <p class="inline-lead-card__sub">Без спама и навязчивых обзвонов. Ответит инженер по внедрению 1С и Битрикс24.</p>
-
-            <form class="inline-form" id="inlineLeadForm" data-lead-form data-source="Форма в контактах">
+          <div class="consult-form-card">
+            <span class="consult-form-card__kicker">ФОРМА ПРИЁМА (БЕЗ CAPTCHA)</span>
+            <form class="inline-form" id="inlineLeadForm" data-lead-form data-source="Форма приёма (Баннер)">
               <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="inlineName">Ваше имя</label>
-                  <input type="text" id="inlineName" name="name" placeholder="Иван Петров">
-                </div>
-                <div class="form-field">
-                  <label for="inlinePhone">Телефон *</label>
-                  <input type="tel" id="inlinePhone" name="phone" placeholder="+7 (999) 123-45-67" required>
-                </div>
+              <div class="form-field">
+                <label for="inlineName">Ваше имя</label>
+                <input type="text" id="inlineName" name="name" placeholder="Например, Александр">
               </div>
               <div class="form-field">
-                <label for="inlineTask">Коротко о задаче (необязательно)</label>
-                <input type="text" id="inlineTask" name="comment" placeholder="Например: нужен обмен 1С:УТ с Битрикс24 или настройка ТСД">
+                <label for="inlinePhone">Телефон *</label>
+                <input type="tel" id="inlinePhone" name="phone" placeholder="+7 (999) 123-45-67" required>
               </div>
-              <div class="channel-picker channel-picker--light">
-                <span class="channel-picker__label">Удобный способ связи:</span>
-                <div class="channel-picker__options">
-                  <label class="channel-chip channel-chip--light"><input type="radio" name="channel" value="Звонок" checked><span>Звонок</span></label>
-                  <label class="channel-chip channel-chip--light"><input type="radio" name="channel" value="Telegram"><span>Telegram</span></label>
-                  <label class="channel-chip channel-chip--light"><input type="radio" name="channel" value="WhatsApp"><span>WhatsApp</span></label>
-                </div>
+              <div class="form-field">
+                <label for="inlineTask">Сообщение (необязательно)</label>
+                <input type="text" id="inlineTask" name="comment" placeholder="Какая 1С или задача на складе / в Б24?">
               </div>
               <label class="consent-check">
                 <input type="checkbox" name="consent" checked required>
-                <span>Согласен с политикой обработки персональных данных</span>
+                <span>Согласен с обработкой персональных данных</span>
               </label>
-              <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку в Битрикс24</button>
+              <button type="submit" class="btn btn--dark btn--lg btn--full">Оставить заявку</button>
+              <p class="consult-form-card__sla">Свяжемся в рабочее время. Ответ обычно в течение часа.</p>
             </form>
-          </div>
-
-          <div class="offices-card">
-            <h3>Контакты и офисы</h3>
-            <div class="office-block">
-              <span class="office-city">Санкт-Петербург (головной офис)</span>
-              <p>Шоссе Революции, д. 69, лит. Б, офис 405</p>
-              <a href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C%20%D0%A8%D0%BE%D1%81%D1%81%D0%B5%20%D0%A0%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8%2C%2069" target="_blank" rel="noopener noreferrer" class="office-map-link">Открыть на Яндекс.Картах →</a>
-            </div>
-            <div class="office-block">
-              <span class="office-city">Псков</span>
-              <p>ул. Советская, д. 60А, офис 44</p>
-              <a href="https://yandex.ru/maps/?text=%D0%9F%D1%81%D0%BA%D0%BE%D0%B2%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B0%D1%8F%2C%2060%D0%90" target="_blank" rel="noopener noreferrer" class="office-map-link">Открыть на Яндекс.Картах →</a>
-            </div>
-            <div class="direct-contacts-list">
-              <div><span>Телефон:</span> <a href="tel:+79215666871">+7 (921) 566-68-71</a></div>
-              <div><span>Email:</span> <a href="mailto:zakaz@manasoft.ru">zakaz@manasoft.ru</a></div>
-              <div><span>Режим работы:</span> <strong>Пн–Пт 9:00–18:00 (МСК)</strong></div>
-              <div><span>Реквизиты:</span> <strong>ИП Манахимов А.М. • 1С:Франчайзи</strong></div>
-            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <div class="brand">
-          <svg class="brand__mark" width="34" height="34" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <rect width="38" height="38" rx="10" fill="#1E293B"/>
-            <path d="M9.5 26V12H13.5L19 20.5L24.5 12H28.5V26H24.8V18.2L20.1 25.3H17.9L13.2 18.2V26H9.5Z" fill="#FFFFFF"/>
-            <circle cx="29.5" cy="9.5" r="3" fill="#F59E0B"/>
-          </svg>
-          <span class="brand__text">
-            <span class="brand__name brand__name--light">МАНАСОФТ</span>
-            <span class="brand__sub">Официальный 1С:Франчайзи</span>
-          </span>
+  <!-- Футер в стиле чистой карточки -->
+  <footer class="footer-shell">
+    <div class="container">
+      <div class="footer-card">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="#top" class="brand">
+              <svg class="brand__mark" width="36" height="36" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="38" height="38" rx="11" fill="#FFB800"/>
+                <path d="M9.5 26V12H13.5L19 20.5L24.5 12H28.5V26H24.8V18.2L20.1 25.3H17.9L13.2 18.2V26H9.5Z" fill="#121316"/>
+              </svg>
+              <span class="brand__text">
+                <span class="brand__name">МАНАСОФТ</span>
+                <span class="brand__sub">Сервисы 1С · Склад · Б24</span>
+              </span>
+            </a>
+            <p class="footer-card__copy">Комплексная автоматизация бизнеса в Санкт-Петербурге, Пскове и по всей России.</p>
+            <span class="partner-badge">★ Официальный партнёр «1С:Франчайзи»</span>
+          </div>
+
+          <div class="footer__col">
+            <h4>СЕРВИСЫ И УСЛУГИ</h4>
+            <a href="/uslugi/1c/">Внедрение и доработка 1С</a>
+            <a href="/uslugi/sklad-tsd/">Склад и ТСД (Клеверенс)</a>
+            <a href="/uslugi/bitrix24/">Битрикс24 CRM + 1С</a>
+            <a href="/uslugi/oborudovanie/">Онлайн-кассы и 54-ФЗ</a>
+            <a href="#tariffs">Тарифы сопровождения SLA</a>
+          </div>
+
+          <div class="footer__col">
+            <h4>РАЗДЕЛЫ</h4>
+            <a href="#blog">Блог и разборы 2026</a>
+            <a href="#services-catalog">Каталог сервисов 1С</a>
+            <a href="#hardware">Оборудование</a>
+            <a href="#kb">База знаний</a>
+            <a href="/modernize/">Сравнить: Модернизация INTEC</a>
+          </div>
+
+          <div class="footer__col">
+            <h4>КОНТАКТЫ</h4>
+            <a href="tel:+79215666871">+7 (921) 566-68-71</a>
+            <a href="mailto:zakaz@manasoft.ru">zakaz@manasoft.ru</a>
+            <span>СПб, Шоссе Революции, 69Б, оф. 405</span>
+            <span>Псков, ул. Советская, 60А, оф. 44</span>
+            <span>Пн–Пт, 9:00–18:00 (МСК)</span>
+          </div>
         </div>
-        <p class="footer__copy">Комплексная автоматизация бизнеса в Санкт-Петербурге, Пскове и по всей России. ИП Манахимов А.М.</p>
-      </div>
 
-      <div class="footer__col">
-        <h4>Направления</h4>
-        <a href="/uslugi/1c/">Внедрение и доработка 1С</a>
-        <a href="/uslugi/sklad-tsd/">Склад и ТСД (Клеверенс)</a>
-        <a href="/uslugi/bitrix24/">Битрикс24 CRM</a>
-        <a href="/uslugi/oborudovanie/">Кассы 54-ФЗ и маркировка</a>
+        <div class="footer-card__bottom">
+          <span>© 2026 Манасофт (manasoft.ru) • ИП Манахимов А.М.</span>
+          <span>Прямая интеграция заявок с Битрикс24 REST API</span>
+        </div>
       </div>
-
-      <div class="footer__col">
-        <h4>Клиентам</h4>
-        <a href="/uslugi/">Все услуги</a>
-        <a href="#calculator">Калькулятор стоимости</a>
-        <a href="#cases">Кейсы и результаты</a>
-        <a href="#pricing">Тарифы и SLA</a>
-      </div>
-
-      <div class="footer__col">
-        <h4>Связаться</h4>
-        <a href="tel:+79215666871">+7 (921) 566-68-71</a>
-        <a href="mailto:zakaz@manasoft.ru">zakaz@manasoft.ru</a>
-        <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
-        <a href="https://wa.me/79215666871" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
-      </div>
-    </div>
-    <div class="container footer__bottom">
-      <span>© 2026 Манасофт. Концепт-прототип нового сайта для manasoft.ru.</span>
-      <span>Работает напрямую с Битрикс24 REST API • Готов к Яндекс Директ</span>
     </div>
   </footer>
 
-  <!-- Mobile Sticky Bottom Conversion Bar -->
+  <!-- Плавающий виджет быстрой связи (справа внизу на десктопе) -->
+  <div class="fab-widget" id="fabWidget">
+    <div class="fab-menu" id="fabMenu" hidden>
+      <a href="tel:+79215666871" class="fab-menu__item">📞 Позвонить: +7 (921) 566-68-71</a>
+      <button type="button" class="fab-menu__item" data-open-lead="Обратный звонок (Виджет)">⚡ Заказать обратный звонок</button>
+      <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="fab-menu__item">✈️ Написать в Telegram</a>
+      <a href="https://wa.me/79215666871" target="_blank" rel="noopener noreferrer" class="fab-menu__item">💬 Написать в WhatsApp</a>
+      <a href="mailto:zakaz@manasoft.ru" class="fab-menu__item">✉️ zakaz@manasoft.ru</a>
+    </div>
+    <button type="button" class="fab-trigger" id="fabToggle" aria-label="Открыть быстрые контакты" aria-expanded="false">
+      💬 Связаться с инженером
+    </button>
+  </div>
+
+  <!-- Мобильная нижняя панель -->
   <div class="mobile-sticky-bar" aria-label="Быстрые действия">
     <a href="tel:+79215666871" class="mobile-sticky-bar__btn">Позвонить</a>
     <a href="https://t.me/+79215666871" target="_blank" rel="noopener noreferrer" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--tg">Telegram</a>
-    <button type="button" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--cta" data-open-lead="Заявка с мобильной панели">Расчёт</button>
+    <button type="button" class="mobile-sticky-bar__btn mobile-sticky-bar__btn--cta" data-open-lead="Заявка с мобильной панели">Заявка</button>
   </div>
 
-  <!-- Quick Lead Modal -->
+  <!-- Модалка быстрой заявки -->
   <div class="modal" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="leadModalTitle" hidden>
     <div class="modal__backdrop" data-close-modal></div>
     <div class="modal__dialog">
@@ -902,18 +932,9 @@
       <form id="modalLeadForm" data-lead-form data-source="Модальное окно">
         <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="service" id="leadModalServiceInput" value="Общая консультация">
-        <div class="form-field">
-          <label for="modalName">Ваше имя</label>
-          <input type="text" id="modalName" name="name" placeholder="Как к вам обращаться">
-        </div>
-        <div class="form-field">
-          <label for="modalPhone">Телефон *</label>
-          <input type="tel" id="modalPhone" name="phone" placeholder="+7 (999) 123-45-67" required>
-        </div>
-        <div class="form-field">
-          <label for="modalComment">Комментарий (необязательно)</label>
-          <input type="text" id="modalComment" name="comment" placeholder="Какая конфигурация 1С или задача?">
-        </div>
+        <div class="form-field"><label for="modalName">Ваше имя</label><input type="text" id="modalName" name="name" placeholder="Как к вам обращаться"></div>
+        <div class="form-field"><label for="modalPhone">Телефон *</label><input type="tel" id="modalPhone" name="phone" placeholder="+7 (999) 123-45-67" required></div>
+        <div class="form-field"><label for="modalComment">Комментарий (необязательно)</label><input type="text" id="modalComment" name="comment" placeholder="Какая конфигурация 1С или задача?"></div>
         <div class="channel-picker channel-picker--light">
           <span class="channel-picker__label">Как удобнее ответить?</span>
           <div class="channel-picker__options">
@@ -922,52 +943,43 @@
             <label class="channel-chip channel-chip--light"><input type="radio" name="channel" value="Звонок"><span>Звонок</span></label>
           </div>
         </div>
-        <label class="consent-check">
-          <input type="checkbox" name="consent" checked required>
-          <span>Согласен с обработкой персональных данных</span>
-        </label>
+        <label class="consent-check"><input type="checkbox" name="consent" checked required><span>Согласен с обработкой персональных данных</span></label>
         <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку</button>
       </form>
     </div>
   </div>
 
-  <!-- Case Detail Modal -->
-  <div class="modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle" hidden>
+  <!-- Модалка статьи / инструкции из Базы знаний -->
+  <div class="modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle" hidden>
     <div class="modal__backdrop" data-close-modal></div>
     <div class="modal__dialog modal__dialog--wide">
       <button type="button" class="modal__close" data-close-modal aria-label="Закрыть окно">×</button>
-      <span class="section-kicker" id="caseModalBadge">Кейс</span>
-      <h3 class="modal__title" id="caseModalTitle">Детали проекта</h3>
-      <div class="case-modal-body" id="caseModalBody"></div>
+      <span class="section-kicker" id="articleModalBadge">Материал</span>
+      <h3 class="modal__title" id="articleModalTitle">Заголовок статьи</h3>
+      <div class="case-modal-body" id="articleModalBody"></div>
       <div class="case-modal-actions">
-        <button type="button" class="btn btn--primary" id="caseModalCta">Хочу похожий результат</button>
+        <button type="button" class="btn btn--primary" id="articleModalCta">Обсудить задачу с инженером</button>
         <button type="button" class="btn btn--outline" data-close-modal>Закрыть</button>
       </div>
     </div>
   </div>
 
-  <!-- Bitrix24 & Yandex Metrika Inspector Modal -->
+  <!-- Инспектор Б24 и Метрики -->
   <div class="modal" id="inspectorModal" role="dialog" aria-modal="true" aria-labelledby="inspectorModalTitle" hidden>
     <div class="modal__backdrop" data-close-modal></div>
     <div class="modal__dialog modal__dialog--wide">
       <button type="button" class="modal__close" data-close-modal aria-label="Закрыть окно">×</button>
       <span class="section-kicker">Техническая проверка интеграции</span>
       <h3 class="modal__title" id="inspectorModalTitle">Payload для Битрикс24 (crm.lead.add) и цели Яндекс Метрики</h3>
-      <p class="modal__sub" id="inspectorStatus">Показывает точные данные, которые уходят в вашу CRM и аналитику при последней отправке формы или в текущем состоянии.</p>
+      <p class="modal__sub">Показывает точные данные, которые уходят в вашу CRM и аналитику при последней отправке формы.</p>
       <div class="inspector-grid">
-        <div>
-          <h4 class="inspector-label">JSON → Битрикс24 REST API (crm.lead.add)</h4>
-          <pre class="code-block" id="inspectorB24Json"></pre>
-        </div>
-        <div>
-          <h4 class="inspector-label">События Яндекс Метрики (reachGoal)</h4>
-          <pre class="code-block" id="inspectorYmJson"></pre>
-        </div>
+        <div><h4 class="inspector-label">JSON → Битрикс24 REST API (crm.lead.add)</h4><pre class="code-block" id="inspectorB24Json"></pre></div>
+        <div><h4 class="inspector-label">События Яндекс Метрики (reachGoal)</h4><pre class="code-block" id="inspectorYmJson"></pre></div>
       </div>
     </div>
   </div>
 
-  <!-- Success Toast -->
+  <!-- Toast -->
   <div class="toast" id="successToast" role="status" aria-live="polite" hidden>
     <div class="toast__content">
       <strong id="toastTitle">Заявка принята и передана в Битрикс24</strong>
