@@ -1,0 +1,794 @@
+/* ==========================================================================
+   3-Concept Visual Design System (A: Tech Dark, B: Light Minimal, C: Graphite + Amber 1C)
+   + 3D Parallax Hero Stage & Smooth Animations
+   ========================================================================== */
+
+/* Top Concept Studio Switcher Bar */
+.studio-bar {
+  background: #090D16;
+  color: #E2E8F0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  font-size: 13px;
+  position: relative;
+  z-index: 95;
+}
+
+.studio-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  flex-wrap: wrap;
+}
+
+.studio-bar__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.studio-bar__label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #94A3B8;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.studio-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.studio-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid #263147;
+  background: #111827;
+  color: #CBD5E1;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.studio-tab:hover {
+  border-color: #60A5FA;
+  color: #FFFFFF;
+}
+
+.studio-tab.is-active {
+  background: #2563EB;
+  border-color: #3B82F6;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.45);
+}
+
+.studio-tab__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.studio-bar__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.theme-meta-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 11.5px;
+  color: #CBD5E1;
+}
+
+.theme-swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.theme-swatches i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  display: inline-block;
+}
+
+.studio-link-alt {
+  font-size: 12px;
+  font-weight: 600;
+  color: #93C5FD;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  background: rgba(37, 99, 235, 0.12);
+  transition: all 0.15s ease;
+}
+
+.studio-link-alt:hover {
+  background: rgba(37, 99, 235, 0.24);
+  color: #FFFFFF;
+}
+
+/* Inline Yandex Direct Quick Pill Strip inside Hero */
+.direct-intent-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.direct-intent-strip__lbl {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.direct-pill {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.direct-pill:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.direct-pill.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--btn-primary-ink, #FFFFFF);
+}
+
+/* ==========================================================================
+   3D Interactive Parallax Hero Stage
+   ========================================================================== */
+.hero-3d-wrap {
+  perspective: 1200px;
+}
+
+.hero-3d-stage {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.22s ease-out;
+  border-radius: 24px;
+  padding: 16px;
+  background: var(--stage-bg, #0D1424);
+  border: 1px solid var(--stage-border, rgba(148, 163, 184, 0.2));
+  box-shadow: var(--stage-shadow, 0 28px 60px -18px rgba(0, 0, 0, 0.55));
+}
+
+.hero-3d-glow {
+  position: absolute;
+  inset: -14px;
+  border-radius: 30px;
+  background: var(--stage-glow, radial-gradient(circle at 70% 30%, rgba(59, 130, 246, 0.3), transparent 60%));
+  z-index: -1;
+  pointer-events: none;
+  filter: blur(18px);
+}
+
+.hero-3d-media {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--stage-media-bg, #060913);
+  border: 1px solid var(--stage-media-border, rgba(255, 255, 255, 0.08));
+}
+
+.hero-3d-media img {
+  width: 100%;
+  aspect-ratio: 17 / 12;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.25s ease, transform 0.35s ease;
+}
+
+.hero-3d-stage:hover .hero-3d-media img {
+  transform: scale(1.018);
+}
+
+/* Floating 3D Depth HUD Badges */
+.hud-badge {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: var(--hud-bg, rgba(15, 23, 42, 0.86));
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--hud-border, rgba(96, 165, 250, 0.35));
+  color: var(--hud-ink, #F8FAFC);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+  transform: translateZ(34px);
+  pointer-events: none;
+  animation: floatHud 5.5s ease-in-out infinite;
+}
+
+.hud-badge--top {
+  top: 14px;
+  left: 14px;
+}
+
+.hud-badge--bottom {
+  bottom: 14px;
+  right: 14px;
+  animation-delay: -2.6s;
+}
+
+.hud-badge strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  line-height: 1.15;
+}
+
+.hud-badge span {
+  display: block;
+  font-size: 11px;
+  opacity: 0.78;
+}
+
+.hud-badge__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25);
+  flex-shrink: 0;
+}
+
+@keyframes floatHud {
+  0%, 100% { transform: translateZ(34px) translateY(0px); }
+  50% { transform: translateZ(34px) translateY(-6px); }
+}
+
+.hero-3d-tabs-wrap {
+  margin-top: 12px;
+}
+
+.hero-3d-stage .ecosystem-tabs {
+  margin-bottom: 10px;
+}
+
+.hero-3d-stage .ecosystem-readout {
+  background: var(--readout-bg, rgba(6, 9, 19, 0.72));
+  border-color: var(--stage-border, rgba(148, 163, 184, 0.18));
+}
+
+/* Primary CTA Sheen Hover */
+.btn--primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn--primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -110%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.55s ease;
+}
+
+.btn--primary:hover::after {
+  left: 140%;
+}
+
+/* Smooth Scroll Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   CONCEPT A: TECH DARK (Linear / Selectel / Cloud.ru)
+   ========================================================================== */
+html[data-theme="a"] {
+  --bg: #060913;
+  --surface: #0D1424;
+  --surface-muted: #090E1B;
+  --dark: #050811;
+  --dark-card: #0F172A;
+  --ink: #F8FAFC;
+  --text: #CBD5E1;
+  --muted: #94A3B8;
+  --border: rgba(148, 163, 184, 0.18);
+  --primary: #3B82F6;
+  --primary-hover: #2563EB;
+  --primary-soft: rgba(59, 130, 246, 0.15);
+  --amber-soft: rgba(245, 158, 11, 0.16);
+  --emerald-soft: rgba(16, 185, 129, 0.15);
+  --btn-primary-ink: #FFFFFF;
+  --font-display: 'Unbounded', 'Manrope', sans-serif;
+  --font-sans: 'Onest', 'Inter', system-ui, sans-serif;
+  --stage-bg: rgba(13, 20, 36, 0.9);
+  --stage-border: rgba(59, 130, 246, 0.28);
+  --stage-glow: radial-gradient(circle at 60% 35%, rgba(59, 130, 246, 0.38), rgba(6, 182, 212, 0.16), transparent 70%);
+  --stage-media-bg: #060913;
+  --hud-bg: rgba(13, 20, 36, 0.88);
+  --hud-border: rgba(56, 189, 248, 0.4);
+  --hud-ink: #F8FAFC;
+  --readout-bg: rgba(6, 9, 19, 0.78);
+}
+
+html[data-theme="a"] body {
+  background: radial-gradient(circle at 18% 0%, rgba(37, 99, 235, 0.14), transparent 38%), #060913;
+}
+
+html[data-theme="a"] .header {
+  background: rgba(6, 9, 19, 0.85);
+  border-bottom-color: rgba(148, 163, 184, 0.16);
+}
+
+html[data-theme="a"] .hero {
+  background:
+    radial-gradient(circle at 78% 18%, rgba(59, 130, 246, 0.18), transparent 44%),
+    radial-gradient(circle at 14% 80%, rgba(6, 182, 212, 0.10), transparent 40%),
+    #060913;
+}
+
+html[data-theme="a"] .hero__title {
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.18;
+}
+
+html[data-theme="a"] .eyebrow {
+  background: rgba(59, 130, 246, 0.14);
+  border-color: rgba(96, 165, 250, 0.35);
+  color: #93C5FD;
+}
+
+html[data-theme="a"] .service-card--featured {
+  background: linear-gradient(180deg, #111A2E 0%, #0D1424 100%);
+}
+
+html[data-theme="a"] .service-tag {
+  background: rgba(148, 163, 184, 0.12);
+  color: #CBD5E1;
+}
+
+html[data-theme="a"] .service-tag--emerald,
+html[data-theme="a"] .case-badge {
+  background: rgba(16, 185, 129, 0.16);
+  color: #6EE7B7;
+}
+
+html[data-theme="a"] .service-tag--blue,
+html[data-theme="a"] .case-badge--blue {
+  background: rgba(59, 130, 246, 0.18);
+  color: #93C5FD;
+}
+
+html[data-theme="a"] .case-badge--amber,
+html[data-theme="a"] .vendor-pill--1c {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(245, 158, 11, 0.35);
+  color: #FCD34D;
+}
+
+html[data-theme="a"] .case-card__kpi {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+html[data-theme="a"] .case-card__kpi strong {
+  color: #60A5FA;
+}
+
+html[data-theme="a"] .filter-btn.is-active {
+  background: #3B82F6;
+  border-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+html[data-theme="a"] .form-field input {
+  background: #060913;
+  border-color: #26354D;
+  color: #F8FAFC;
+}
+
+html[data-theme="a"] .form-field input::placeholder {
+  color: #64748B;
+}
+
+html[data-theme="a"] .modal__dialog,
+html[data-theme="a"] .mobile-drawer__panel {
+  background: #0D1424;
+  color: #F8FAFC;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+html[data-theme="a"] .mobile-sticky-bar {
+  background: rgba(6, 9, 19, 0.94);
+}
+
+html[data-theme="a"] .mobile-sticky-bar__btn--tg {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #7DD3FC;
+}
+
+/* ==========================================================================
+   CONCEPT B: LIGHT MINIMALISM (Apple / Контур / Т-Бизнес)
+   ========================================================================== */
+html[data-theme="b"] {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-muted: #F5F6F8;
+  --dark: #0F172A;
+  --dark-card: #FFFFFF;
+  --ink: #0F172A;
+  --text: #334155;
+  --muted: #64748B;
+  --border: #E5E7EB;
+  --primary: #1E5EFF;
+  --primary-hover: #1549D6;
+  --primary-soft: #EEF3FF;
+  --btn-primary-ink: #FFFFFF;
+  --font-display: 'Golos Text', 'Inter', sans-serif;
+  --font-sans: 'Golos Text', 'Inter', system-ui, sans-serif;
+  --stage-bg: #F5F6F8;
+  --stage-border: #E5E7EB;
+  --stage-glow: radial-gradient(circle at 65% 35%, rgba(30, 94, 255, 0.14), transparent 65%);
+  --stage-media-bg: #F5F6F8;
+  --stage-media-border: #E5E7EB;
+  --stage-shadow: 0 24px 50px -18px rgba(15, 23, 42, 0.12);
+  --hud-bg: rgba(255, 255, 255, 0.92);
+  --hud-border: #DBEAFE;
+  --hud-ink: #0F172A;
+  --readout-bg: #FFFFFF;
+}
+
+html[data-theme="b"] .hero {
+  background: #FFFFFF;
+  padding: 60px 0 68px;
+}
+
+html[data-theme="b"] .ecosystem-readout__main strong {
+  color: #0F172A;
+}
+
+html[data-theme="b"] .ecosystem-readout__main p {
+  color: #475569;
+}
+
+html[data-theme="b"] .eco-tab {
+  background: #FFFFFF;
+  border-color: #E2E8F0;
+  color: #334155;
+}
+
+html[data-theme="b"] .eco-tab.is-active {
+  background: #1E5EFF;
+  border-color: #1E5EFF;
+  color: #FFFFFF;
+}
+
+html[data-theme="b"] .eco-metric {
+  background: #F8FAFC;
+  border-color: #E2E8F0;
+}
+
+html[data-theme="b"] .eco-metric__val {
+  color: #1E5EFF;
+}
+
+html[data-theme="b"] .section--dark {
+  background: #F5F6F8;
+  color: #0F172A;
+  border-top: 1px solid #E5E7EB;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+html[data-theme="b"] .section-title--light {
+  color: #0F172A;
+}
+
+html[data-theme="b"] .section-desc--light {
+  color: #475569;
+}
+
+html[data-theme="b"] .section-kicker--light {
+  color: #1E5EFF;
+}
+
+html[data-theme="b"] .calc-guarantee {
+  background: #FFFFFF;
+  border-color: #E5E7EB;
+}
+
+html[data-theme="b"] .calc-guarantee strong {
+  color: #0F172A;
+}
+
+html[data-theme="b"] .calc-guarantee span {
+  color: #64748B;
+}
+
+html[data-theme="b"] .calc-card {
+  background: #FFFFFF;
+  border-color: #E5E7EB;
+  box-shadow: 0 24px 48px -18px rgba(15, 23, 42, 0.12);
+}
+
+html[data-theme="b"] .calc-step__title,
+html[data-theme="b"] .calc-option strong,
+html[data-theme="b"] .calc-estimate-value {
+  color: #0F172A;
+}
+
+html[data-theme="b"] .calc-option {
+  background: #F8FAFC;
+  border-color: #E2E8F0;
+}
+
+html[data-theme="b"] .calc-option.is-selected {
+  background: #EEF3FF;
+  border-color: #1E5EFF;
+}
+
+html[data-theme="b"] .calc-progress-bar {
+  background: #E2E8F0;
+}
+
+html[data-theme="b"] .calc-estimate-box {
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+html[data-theme="b"] .calc-estimate-label {
+  color: #047857;
+}
+
+html[data-theme="b"] .calc-estimate-summary,
+html[data-theme="b"] .calc-form label,
+html[data-theme="b"] .consent-check--dark {
+  color: #334155;
+}
+
+html[data-theme="b"] .calc-form .form-field input {
+  background: #FFFFFF;
+  border-color: #CBD5E1;
+  color: #0F172A;
+}
+
+html[data-theme="b"] .channel-picker__label {
+  color: #0F172A;
+}
+
+html[data-theme="b"] .channel-chip span {
+  background: #F1F5F9;
+  border-color: #E2E8F0;
+  color: #334155;
+}
+
+html[data-theme="b"] .channel-chip input:checked + span {
+  background: #1E5EFF;
+  border-color: #1E5EFF;
+  color: #FFFFFF;
+}
+
+html[data-theme="b"] .btn--ghost-light {
+  background: #F1F5F9;
+  border-color: #CBD5E1;
+  color: #0F172A;
+}
+
+/* ==========================================================================
+   CONCEPT C: GRAPHITE + AMBER 1C (Bold Industrial Contrast)
+   ========================================================================== */
+html[data-theme="c"] {
+  --bg: #FAF9F5;
+  --surface: #FFFFFF;
+  --surface-muted: #F3F0E6;
+  --dark: #121316;
+  --dark-card: #1A1C22;
+  --ink: #121316;
+  --text: #33363D;
+  --muted: #666A73;
+  --border: #E5E0D5;
+  --primary: #FFB800;
+  --primary-hover: #EAA600;
+  --primary-soft: #FEF3C7;
+  --btn-primary-ink: #121316;
+  --font-display: 'Manrope', sans-serif;
+  --font-sans: 'Onest', 'Inter', system-ui, sans-serif;
+  --stage-bg: #1B1D22;
+  --stage-border: rgba(255, 184, 0, 0.35);
+  --stage-glow: radial-gradient(circle at 60% 35%, rgba(255, 184, 0, 0.28), transparent 65%);
+  --stage-media-bg: #121316;
+  --hud-bg: rgba(18, 19, 22, 0.9);
+  --hud-border: rgba(255, 184, 0, 0.45);
+  --hud-ink: #F8FAFC;
+  --readout-bg: #121316;
+}
+
+html[data-theme="c"] .header {
+  background: rgba(18, 19, 22, 0.94);
+  border-bottom-color: #272A32;
+}
+
+html[data-theme="c"] .brand__name,
+html[data-theme="c"] .header__phone,
+html[data-theme="c"] .nav__link {
+  color: #F4F4F5;
+}
+
+html[data-theme="c"] .nav__link:hover {
+  color: #FFB800;
+}
+
+html[data-theme="c"] .header__phone {
+  border-color: #2E323C;
+  background: #1B1D22;
+}
+
+html[data-theme="c"] .icon-btn {
+  background: #1B1D22;
+  border-color: #2E323C;
+}
+
+html[data-theme="c"] .mobile-menu-btn {
+  background: #1B1D22;
+  border-color: #2E323C;
+}
+
+html[data-theme="c"] .mobile-menu-btn span {
+  background: #F4F4F5;
+}
+
+html[data-theme="c"] .hero {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(255, 184, 0, 0.14), transparent 46%),
+    #121316;
+  color: #F8FAFC;
+  border-bottom-color: #272A32;
+}
+
+html[data-theme="c"] .hero__title {
+  color: #FFFFFF;
+}
+
+html[data-theme="c"] .hero__subtitle,
+html[data-theme="c"] .proof-pill {
+  color: #D4D4D8;
+}
+
+html[data-theme="c"] .eyebrow {
+  background: rgba(255, 184, 0, 0.14);
+  border-color: rgba(255, 184, 0, 0.38);
+  color: #FDE047;
+}
+
+html[data-theme="c"] .hero .btn--outline {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #3F3F46;
+  color: #F4F4F5;
+}
+
+html[data-theme="c"] .hero .btn--outline:hover {
+  border-color: #FFB800;
+  color: #FFB800;
+}
+
+html[data-theme="c"] .hero .direct-intent-strip {
+  border-top-color: #272A32;
+}
+
+html[data-theme="c"] .hero .direct-intent-strip__lbl {
+  color: #A1A1AA;
+}
+
+html[data-theme="c"] .hero .direct-pill {
+  background: #1B1D22;
+  border-color: #2E323C;
+  color: #E4E4E7;
+}
+
+html[data-theme="c"] .btn--primary,
+html[data-theme="c"] .mobile-sticky-bar__btn--cta,
+html[data-theme="c"] .direct-pill.is-active,
+html[data-theme="c"] .studio-tab.is-active {
+  background: #FFB800;
+  border-color: #FFB800;
+  color: #121316;
+  box-shadow: 0 8px 22px -6px rgba(255, 184, 0, 0.45);
+}
+
+html[data-theme="c"] .btn--primary:hover {
+  background: #EAA600;
+}
+
+html[data-theme="c"] .section-kicker {
+  color: #B45309;
+}
+
+html[data-theme="c"] .case-card__kpi strong,
+html[data-theme="c"] .case-card__link {
+  color: #B45309;
+}
+
+html[data-theme="c"] .price-card__badge {
+  background: #121316;
+  color: #FFB800;
+}
+
+html[data-theme="c"] .eco-tab.is-active {
+  background: #FFB800;
+  border-color: #FFB800;
+  color: #121316;
+}
+
+html[data-theme="c"] .calc-option.is-selected {
+  background: rgba(255, 184, 0, 0.16);
+  border-color: #FFB800;
+}
+
+html[data-theme="c"] .calc-steps-indicator span.is-active {
+  color: #FFB800;
+}
+
+html[data-theme="c"] .calc-progress-bar__fill {
+  background: linear-gradient(90deg, #FFB800, #10B981);
+}
+
+@media (max-width: 768px) {
+  .theme-meta-chip {
+    display: none;
+  }
+  .hud-badge {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hud-badge,
+  .reveal-item,
+  .hero-3d-stage {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

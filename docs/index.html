@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="a">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,32 +7,43 @@
   <meta name="description" content="Официальный 1С:Франчайзи. Внедрение и сопровождение 1С, автоматизация склада (ТСД и Клеверенс), Битрикс24 CRM и торговое оборудование с гарантией по договору SLA.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="concepts.css">
 </head>
 <body>
 
-  <!-- Yandex Direct Adaptive Demo Bar -->
-  <div class="direct-bar" id="directBar">
-    <div class="container direct-bar__inner">
-      <div class="direct-bar__left">
-        <span class="direct-bar__badge">
+  <!-- 3-Concept Visual Design Switcher -->
+  <div class="studio-bar" id="studioBar">
+    <div class="container studio-bar__inner">
+      <div class="studio-bar__left">
+        <span class="studio-bar__label">
           <span class="pulse-dot"></span>
-          Демо-режим Яндекс Директ
+          Дизайн-концепт:
         </span>
-        <span class="direct-bar__label">Выберите рекламную кампанию для проверки адаптации оффера:</span>
+        <div class="studio-tabs" role="tablist" aria-label="Выбор визуального концепта">
+          <button type="button" class="studio-tab is-active" data-theme-btn="a">
+            <span class="studio-tab__dot" style="background: #3B82F6;"></span>
+            A · Tech Dark
+          </button>
+          <button type="button" class="studio-tab" data-theme-btn="b">
+            <span class="studio-tab__dot" style="background: #F8FAFC;"></span>
+            B · Светлый минимализм
+          </button>
+          <button type="button" class="studio-tab" data-theme-btn="c">
+            <span class="studio-tab__dot" style="background: #FFB800;"></span>
+            C · Графит + Янтарь 1С
+          </button>
+        </div>
       </div>
-      <div class="direct-bar__tabs" role="tablist" aria-label="Симуляция UTM-кампаний Яндекс Директ">
-        <button type="button" class="direct-tab is-active" data-intent="general">Общая главная</button>
-        <button type="button" class="direct-tab" data-intent="1c">Директ: 1С</button>
-        <button type="button" class="direct-tab" data-intent="tsd">Директ: Склад и ТСД</button>
-        <button type="button" class="direct-tab" data-intent="b24">Директ: Битрикс24</button>
-        <button type="button" class="direct-tab" data-intent="kkt">Директ: Оборудование</button>
-      </div>
-      <div class="direct-bar__right">
-        <a href="./modernize/" class="direct-tab" style="text-decoration: none;">Сравнить: Модернизация текущего сайта →</a>
-        <code class="direct-bar__utm" id="utmPreviewBadge">?utm_source=direct&amp;utm_campaign=brand</code>
-        <button type="button" class="direct-bar__close" id="closeDirectBar" aria-label="Скрыть панель Директа" title="Скрыть панель">×</button>
+      <div class="studio-bar__right">
+        <div class="theme-meta-chip" id="themeMetaChip">
+          <span class="theme-swatches" id="themeSwatches">
+            <i style="background:#060913"></i><i style="background:#3B82F6"></i><i style="background:#06B6D4"></i>
+          </span>
+          <span id="themeFontLabel">Unbounded + Onest</span>
+        </div>
+        <a href="./modernize/" class="studio-link-alt">Модернизация INTEC →</a>
       </div>
     </div>
   </div>
@@ -165,112 +176,60 @@
               <span>Двусторонний обмен 1С ↔ Б24</span>
             </div>
           </div>
+
+          <div class="direct-intent-strip" role="tablist" aria-label="Подмена оффера под Яндекс Директ">
+            <span class="direct-intent-strip__lbl">Оффер Директа:</span>
+            <button type="button" class="direct-pill is-active" data-intent="general">Общая</button>
+            <button type="button" class="direct-pill" data-intent="1c">1С</button>
+            <button type="button" class="direct-pill" data-intent="tsd">Склад/ТСД</button>
+            <button type="button" class="direct-pill" data-intent="b24">Битрикс24</button>
+            <button type="button" class="direct-pill" data-intent="kkt">Кассы</button>
+          </div>
         </div>
 
-        <!-- Interactive Ecosystem Architecture Graphic -->
-        <div class="hero__visual">
-          <div class="ecosystem-card">
-            <div class="ecosystem-card__header">
-              <div class="ecosystem-card__title-group">
-                <span class="status-chip"><span class="pulse-dot"></span> Единый контур автоматизации</span>
-                <span class="ecosystem-card__hint">Нажмите на узел, чтобы посмотреть состав работ</span>
-              </div>
-              <span class="ecosystem-card__badge">1С + Б24 + ТСД</span>
-            </div>
-
-            <!-- Crisp SVG Architecture Diagram -->
-            <div class="ecosystem-diagram">
-              <svg class="ecosystem-svg" viewBox="0 0 520 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема интеграции 1С, Склада, Битрикс24 и Касс">
-                <defs>
-                  <linearGradient id="connGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#3B82F6"/>
-                    <stop offset="100%" stop-color="#10B981"/>
-                  </linearGradient>
-                </defs>
-                <!-- Subtle grid -->
-                <rect x="1" y="1" width="518" height="268" rx="16" fill="#0F172A" stroke="#1E293B"/>
-                <!-- Animated connection paths to central hub -->
-                <path d="M138 78 C 195 78, 210 135, 260 135" stroke="#1E293B" stroke-width="2.5"/>
-                <path d="M138 78 C 195 78, 210 135, 260 135" stroke="url(#connGrad)" stroke-width="2.5" stroke-dasharray="6 6" class="flow-line"/>
-
-                <path d="M382 78 C 325 78, 310 135, 260 135" stroke="#1E293B" stroke-width="2.5"/>
-                <path d="M382 78 C 325 78, 310 135, 260 135" stroke="url(#connGrad)" stroke-width="2.5" stroke-dasharray="6 6" class="flow-line"/>
-
-                <path d="M138 192 C 195 192, 210 135, 260 135" stroke="#1E293B" stroke-width="2.5"/>
-                <path d="M138 192 C 195 192, 210 135, 260 135" stroke="url(#connGrad)" stroke-width="2.5" stroke-dasharray="6 6" class="flow-line"/>
-
-                <path d="M382 192 C 325 192, 310 135, 260 135" stroke="#1E293B" stroke-width="2.5"/>
-                <path d="M382 192 C 325 192, 310 135, 260 135" stroke="url(#connGrad)" stroke-width="2.5" stroke-dasharray="6 6" class="flow-line"/>
-
-                <!-- Center Hub -->
-                <circle cx="260" cy="135" r="34" fill="#172554" stroke="#3B82F6" stroke-width="2"/>
-                <circle cx="260" cy="135" r="24" fill="#2563EB"/>
-                <text x="260" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="11" font-weight="800">ОБМЕН</text>
-                <text x="260" y="146" text-anchor="middle" fill="#DBEAFE" font-family="JetBrains Mono, monospace" font-size="9">API / REST</text>
-
-                <!-- Node 1: 1C -->
-                <g class="svg-node is-active" data-node="1c" tabindex="0">
-                  <rect x="16" y="34" width="166" height="72" rx="12" fill="#1E293B" stroke="#F59E0B" stroke-width="2"/>
-                  <rect x="27" y="47" width="28" height="22" rx="6" fill="#F59E0B"/>
-                  <text x="41" y="62" text-anchor="middle" fill="#0B1220" font-family="Manrope, sans-serif" font-size="11" font-weight="800">1С</text>
-                  <text x="63" y="57" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="12" font-weight="700">1С:Предприятие</text>
-                  <text x="63" y="72" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">УТ • УНФ • БП • ERP</text>
-                  <text x="27" y="92" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="10">Учёт, заказы, остатки</text>
-                </g>
-
-                <!-- Node 2: Bitrix24 -->
-                <g class="svg-node" data-node="b24" tabindex="0">
-                  <rect x="338" y="34" width="166" height="72" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
-                  <rect x="349" y="47" width="28" height="22" rx="6" fill="#3B82F6"/>
-                  <text x="363" y="62" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="10" font-weight="800">Б24</text>
-                  <text x="385" y="57" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="12" font-weight="700">Битрикс24 CRM</text>
-                  <text x="385" y="72" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Лиды • Сделки • Задачи</text>
-                  <text x="349" y="92" fill="#60A5FA" font-family="JetBrains Mono, monospace" font-size="9.5">Заявки из Директа → Б24</text>
-                </g>
-
-                <!-- Node 3: Warehouse & TSD -->
-                <g class="svg-node" data-node="tsd" tabindex="0">
-                  <rect x="16" y="164" width="166" height="72" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
-                  <rect x="27" y="177" width="28" height="22" rx="6" fill="#10B981"/>
-                  <text x="41" y="192" text-anchor="middle" fill="#0B1220" font-family="Manrope, sans-serif" font-size="10" font-weight="800">ТСД</text>
-                  <text x="63" y="187" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="12" font-weight="700">Склад и Клеверенс</text>
-                  <text x="63" y="202" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">ТСД • DataMobile</text>
-                  <text x="27" y="222" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="9.5">Приёмка и сборка 0 ошибок</text>
-                </g>
-
-                <!-- Node 4: KKT & Marking -->
-                <g class="svg-node" data-node="kkt" tabindex="0">
-                  <rect x="338" y="164" width="166" height="72" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
-                  <rect x="349" y="177" width="28" height="22" rx="6" fill="#A855F7"/>
-                  <text x="363" y="192" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, sans-serif" font-size="9" font-weight="800">54ФЗ</text>
-                  <text x="385" y="187" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="11.5" font-weight="700">Кассы и Маркировка</text>
-                  <text x="385" y="202" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">АТОЛ • ШТРИХ-М • ЭДО</text>
-                  <text x="349" y="222" fill="#C084FC" font-family="JetBrains Mono, monospace" font-size="10">Честный ЗНАК и 54-ФЗ</text>
-                </g>
-              </svg>
-            </div>
-
-            <!-- Interactive Node Controls & Live KPI Readout -->
-            <div class="ecosystem-tabs" role="tablist" aria-label="Узлы экосистемы">
-              <button type="button" class="eco-tab is-active" data-node="1c">1С:Предприятие</button>
-              <button type="button" class="eco-tab" data-node="tsd">Склад и ТСД</button>
-              <button type="button" class="eco-tab" data-node="b24">Битрикс24</button>
-              <button type="button" class="eco-tab" data-node="kkt">Кассы и 54-ФЗ</button>
-            </div>
-
-            <div class="ecosystem-readout" id="ecoReadout">
-              <div class="ecosystem-readout__main">
-                <strong id="ecoTitle">1С:Предприятие — единое ядро учёта без ручного переноса</strong>
-                <p id="ecoDesc">Настройка УТ, УНФ, БП или Розницы, перенос остатков, автоматический обмен с сайтом, банками и маркетплейсами.</p>
-              </div>
-              <div class="ecosystem-readout__metrics">
-                <div class="eco-metric">
-                  <span class="eco-metric__val" id="ecoMetric1">от 5 дней</span>
-                  <span class="eco-metric__lbl" id="ecoMetric1Lbl">старт внедрения</span>
+        <!-- 3D Interactive Parallax Hero Stage -->
+        <div class="hero__visual hero-3d-wrap">
+          <div class="hero-3d-stage" id="hero3dStage">
+            <div class="hero-3d-glow" aria-hidden="true"></div>
+            <div class="hero-3d-media">
+              <img id="hero3dImg" src="./assets/concepts/hero-3d-dark.svg" alt="3D-визуализация системы автоматизации Манасофт">
+              <div class="hud-badge hud-badge--top">
+                <span class="hud-badge__dot"></span>
+                <div>
+                  <strong>1С ↔ Битрикс24</strong>
+                  <span>синхронизация за 2 сек</span>
                 </div>
-                <div class="eco-metric">
-                  <span class="eco-metric__val" id="ecoMetric2">3 500 ₽/ч</span>
-                  <span class="eco-metric__lbl" id="ecoMetric2Lbl">ставка по договору</span>
+              </div>
+              <div class="hud-badge hud-badge--bottom">
+                <div>
+                  <strong>ТСД • 99,8%</strong>
+                  <span>точность сборки склада</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-3d-tabs-wrap">
+              <div class="ecosystem-tabs" role="tablist" aria-label="Узлы экосистемы">
+                <button type="button" class="eco-tab is-active" data-node="1c">1С:Предприятие</button>
+                <button type="button" class="eco-tab" data-node="tsd">Склад и ТСД</button>
+                <button type="button" class="eco-tab" data-node="b24">Битрикс24</button>
+                <button type="button" class="eco-tab" data-node="kkt">Кассы и 54-ФЗ</button>
+              </div>
+
+              <div class="ecosystem-readout" id="ecoReadout">
+                <div class="ecosystem-readout__main">
+                  <strong id="ecoTitle">1С:Предприятие — единое ядро учёта без ручного переноса</strong>
+                  <p id="ecoDesc">Настройка УТ, УНФ, БП или Розницы, перенос остатков, автоматический обмен с сайтом, банками и маркетплейсами.</p>
+                </div>
+                <div class="ecosystem-readout__metrics">
+                  <div class="eco-metric">
+                    <span class="eco-metric__val" id="ecoMetric1">от 5 дней</span>
+                    <span class="eco-metric__lbl" id="ecoMetric1Lbl">старт внедрения</span>
+                  </div>
+                  <div class="eco-metric">
+                    <span class="eco-metric__val" id="ecoMetric2">3 500 ₽/ч</span>
+                    <span class="eco-metric__lbl" id="ecoMetric2Lbl">ставка по договору</span>
+                  </div>
                 </div>
               </div>
             </div>

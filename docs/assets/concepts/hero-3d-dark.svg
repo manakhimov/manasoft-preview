@@ -1,0 +1,81 @@
+<svg viewBox="0 0 680 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="3D Tech Dark иллюстрация автоматизации">
+  <defs>
+    <radialGradient id="glowBlue" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="680" height="480" rx="24" fill="#060913"/>
+  <ellipse cx="340" cy="240" rx="290" ry="210" fill="url(#glowBlue)"/>
+
+  <!-- Isometric Base Platform -->
+  <path d="M340 120 L560 232 L340 344 L120 232 Z" fill="#0D1424" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M120 232 L340 344 V366 L120 254 Z" fill="#080D1A"/>
+  <path d="M560 232 L340 344 V366 L560 254 Z" fill="#0B1222"/>
+
+  <!-- Glowing Circuit Streams -->
+  <path d="M220 232 L340 172 L460 232 L340 292 Z" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.45" stroke-dasharray="5 5"/>
+  <path d="M260 232 L340 192 L420 232" stroke="#06B6D4" stroke-width="2" filter="url(#neonGlow)"/>
+
+  <!-- Left Isometric Glass Server Stack -->
+  <g transform="translate(0,-12)">
+    <path d="M180 218 L245 185 L310 218 L245 251 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+    <path d="M180 218 L245 251 V286 L180 253 Z" fill="#0F172A" stroke="#1E293B"/>
+    <path d="M310 218 L245 251 V286 L310 253 Z" fill="#162238" stroke="#1E293B"/>
+    <circle cx="204" cy="244" r="3" fill="#10B981"/>
+    <circle cx="216" cy="250" r="3" fill="#3B82F6"/>
+  </g>
+
+  <!-- Center Hero 3D Luminous Core Cube -->
+  <g filter="url(#neonGlow)">
+    <path d="M340 112 L425 156 L340 200 L255 156 Z" fill="url(#cubeTop)" stroke="#93C5FD" stroke-width="1.2"/>
+    <path d="M255 156 L340 200 V284 L255 240 Z" fill="url(#cubeLeft)" stroke="#3B82F6" stroke-width="1"/>
+    <path d="M425 156 L340 200 V284 L425 240 Z" fill="url(#cubeRight)" stroke="#38BDF8" stroke-width="1"/>
+  </g>
+
+  <!-- Floating Glass Display Frame -->
+  <g>
+    <rect x="372" y="138" width="210" height="132" rx="16" fill="url(#glassTop)" stroke="#3B82F6" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect x="390" y="158" width="76" height="8" rx="4" fill="#38BDF8" opacity="0.8"/>
+    <rect x="390" y="174" width="124" height="6" rx="3" fill="#334155"/>
+    <!-- 3D Glowing Bars -->
+    <rect x="394" y="218" width="18" height="32" rx="4" fill="#1E293B"/>
+    <rect x="422" y="204" width="18" height="46" rx="4" fill="#3B82F6"/>
+    <rect x="450" y="192" width="18" height="58" rx="4" fill="#06B6D4"/>
+    <rect x="478" y="178" width="18" height="72" rx="4" fill="#10B981"/>
+    <rect x="506" y="196" width="18" height="54" rx="4" fill="#6366F1"/>
+    <rect x="534" y="170" width="18" height="80" rx="4" fill="#F59E0B"/>
+  </g>
+
+  <!-- Sleek Isometric Handheld Scanner Node -->
+  <g transform="translate(88, 92)">
+    <rect x="20" y="34" width="126" height="74" rx="14" fill="url(#glassTop)" stroke="#06B6D4" stroke-opacity="0.6" stroke-width="1.4"/>
+    <circle cx="48" cy="71" r="16" fill="#0F172A" stroke="#10B981" stroke-width="2"/>
+    <path d="M41 71 L46 76 L56 66" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="76" y="56" width="52" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="76" y="72" width="38" height="6" rx="3" fill="#38BDF8" opacity="0.85"/>
+    <rect x="76" y="84" width="44" height="6" rx="3" fill="#334155"/>
+  </g>
+</svg>

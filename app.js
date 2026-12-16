@@ -189,7 +189,7 @@
     heroPrimaryCta.childNodes[0].textContent = `${cfg.cta} `;
     if (utmPreviewBadge) utmPreviewBadge.textContent = cfg.utm;
 
-    document.querySelectorAll('.direct-tab').forEach((btn) => {
+    document.querySelectorAll('.direct-tab, .direct-pill').forEach((btn) => {
       btn.classList.toggle('is-active', btn.dataset.intent === intentKey);
     });
 
@@ -215,8 +215,8 @@
     });
   }
 
-  // Yandex Direct Demo Bar listeners
-  document.querySelectorAll('.direct-tab').forEach((btn) => {
+  // Yandex Direct Demo Bar / Hero Intent Pill listeners
+  document.querySelectorAll('.direct-tab, .direct-pill').forEach((btn) => {
     btn.addEventListener('click', () => applyIntent(btn.dataset.intent));
   });
 
@@ -606,6 +606,101 @@
       document.getElementById('successToast').hidden = false;
     });
   });
+
+  // 3-Concept Visual Theme Engine (A: Tech Dark, B: Light Minimal, C: Graphite + Amber 1C)
+  const THEMES = {
+    a: {
+      fontLabel: 'Unbounded + Onest',
+      swatches: ['#060913', '#3B82F6', '#06B6D4'],
+      img: 'hero-3d-dark.svg',
+    },
+    b: {
+      fontLabel: 'Golos Text',
+      swatches: ['#FFFFFF', '#F5F6F8', '#1E5EFF'],
+      img: 'hero-3d-light.jpg',
+    },
+    c: {
+      fontLabel: 'Manrope + Onest',
+      swatches: ['#121316', '#FAF9F5', '#FFB800'],
+      img: 'hero-3d-amber.svg',
+    },
+  };
+
+  const hero3dImg = document.getElementById('hero3dImg');
+  const hero3dAssetBase = hero3dImg
+    ? (hero3dImg.getAttribute('src') || '/assets/concepts/hero-3d-dark.svg').replace(/[^/]+$/, '')
+    : '/assets/concepts/';
+
+  function applyTheme(themeKey, updateUrl = false) {
+    const key = THEMES[themeKey] ? themeKey : 'a';
+    const cfg = THEMES[key];
+    document.documentElement.dataset.theme = key;
+
+    if (hero3dImg) {
+      hero3dImg.src = hero3dAssetBase + cfg.img;
+    }
+
+    const fontLbl = document.getElementById('themeFontLabel');
+    if (fontLbl) fontLbl.textContent = cfg.fontLabel;
+
+    const swatchesEl = document.getElementById('themeSwatches');
+    if (swatchesEl) {
+      swatchesEl.innerHTML = cfg.swatches.map((hex) => `<i style="background:${hex}"></i>`).join('');
+    }
+
+    document.querySelectorAll('[data-theme-btn]').forEach((btn) => {
+      btn.classList.toggle('is-active', btn.dataset.themeBtn === key);
+    });
+
+    if (updateUrl && window.history && window.history.replaceState) {
+      const nextUrl = new URL(window.location.href);
+      nextUrl.searchParams.set('theme', key);
+      window.history.replaceState({}, '', nextUrl.toString());
+    }
+  }
+
+  const themeBtns = document.querySelectorAll('[data-theme-btn]');
+  if (themeBtns.length > 0) {
+    const requestedTheme = (urlParams.get('theme') || 'a').toLowerCase();
+    applyTheme(THEMES[requestedTheme] ? requestedTheme : 'a', false);
+    themeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => applyTheme(btn.dataset.themeBtn, true));
+    });
+  }
+
+  // Smooth 3D Pointer Parallax on Hero Stage (desktop only)
+  const hero3dStage = document.getElementById('hero3dStage');
+  if (hero3dStage && window.matchMedia && window.matchMedia('(pointer: fine)').matches) {
+    hero3dStage.addEventListener('mousemove', (e) => {
+      const rect = hero3dStage.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      hero3dStage.style.transform = `rotateX(${(-y * 5).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg)`;
+    });
+    hero3dStage.addEventListener('mouseleave', () => {
+      hero3dStage.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    });
+  }
+
+  // Smooth Scroll Reveal Animations (safe fallback if IntersectionObserver unavailable)
+  const revealTargets = document.querySelectorAll('.service-card, .case-card, .price-card, .arch-step, .wf-item');
+  if ('IntersectionObserver' in window && revealTargets.length > 0) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+    revealTargets.forEach((el) => {
+      el.classList.add('reveal-item');
+      io.observe(el);
+    });
+  }
 
   // Init
   applyIntent(state.intent);
