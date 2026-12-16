@@ -41,6 +41,8 @@ for (const file of ['styles.css', 'concepts.css', 'clean.css', 'modernize.css', 
   copyRecursive(path.join(ROOT, file), path.join(DOCS, file));
 }
 copyRecursive(path.join(ROOT, 'assets'), path.join(DOCS, 'assets'));
+// 5 вариантов первого экрана (относительные пути, копируем как есть)
+copyRecursive(path.join(ROOT, 'variants'), path.join(DOCS, 'variants'));
 
 // 3. Render all HTML pages with depth-safe relative paths
 const writtenPages = [];
