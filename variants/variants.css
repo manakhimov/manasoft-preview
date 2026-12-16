@@ -228,6 +228,38 @@ h1, h2, h3, p { margin: 0; }
 .v5 .dir__tags span { background: #fff; border: 1px solid #ECE9DD; }
 .v5 .sec__more { color: #E30016; }
 
+/* ==========================================================================
+   ВАРИАНТ 2G — Серый графит + 3D (без синего оттенка)
+   ========================================================================== */
+.v2.graphite { background: #F4F4F5; color: #18181B; }
+.v2.graphite .top { background: radial-gradient(1100px 560px at 78% 40%, rgba(255,184,0,.13), transparent 60%), radial-gradient(800px 460px at 8% 0%, rgba(255,255,255,.05), transparent 60%), #1F2023; }
+.v2.graphite .lead { color: #B4B4BB; }
+.v2.graphite .btn--g { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16); }
+.v2.graphite .badge { background: rgba(40,41,45,.85); border-color: rgba(255,255,255,.12); }
+.v2.graphite .stats { border-top-color: rgba(255,255,255,.1); }
+.v2.graphite .dir { box-shadow: 0 10px 30px -18px rgba(24,24,27,.25); }
+.v2.graphite .dir--hl { background: #1F2023; }
+.v2.graphite .dir__tags span { background: #F1F1F3; color: #3F3F46; }
+.v2.graphite .dir--hl .dir__tags span { background: rgba(255,255,255,.08); color: #fff; }
+.v2.graphite .render img { -webkit-mask-image: radial-gradient(ellipse 58% 58% at 50% 50%, #000 52%, transparent 100%); mask-image: radial-gradient(ellipse 58% 58% at 50% 50%, #000 52%, transparent 100%); }
+
+/* ==========================================================================
+   ВАРИАНТ 3G — Серый графит премиум (без синего оттенка)
+   ========================================================================== */
+.v3.graphite { background: #1C1C1F; color: #EDEDEF; }
+.v3.graphite .tile { background: #26262A; border-color: #333338; }
+.v3.graphite .tile--main { background: radial-gradient(600px 400px at 0% 0%, rgba(45,212,191,.10), transparent 60%), #242428; }
+.v3.graphite .lead { color: #A8A8B0; }
+.v3.graphite .btn--g { background: #2E2E33; color: #EDEDEF; border-color: #3C3C42; }
+.v3.graphite .tile--photo::after { background: linear-gradient(180deg, transparent 45%, rgba(20,20,22,.9)); }
+.v3.graphite .tile__tag { background: rgba(28,28,31,.72); }
+.v3.graphite .tile__cap span { color: #C4C4CA; }
+.v3.graphite .tile--core { background: radial-gradient(260px 200px at 50% 40%, rgba(255,194,26,.18), transparent 70%), #26262A; }
+.v3.graphite .tile--core span { color: #A8A8B0; }
+.v3.graphite .stats { background: #242428; border-color: #333338; }
+.v3.graphite .dir { background: #242428; border-color: #333338; }
+.v3.graphite .dir__tags span { background: #2F2F34; color: #D4D4D8; }
+
 /* ---------- Галерея вариантов ---------- */
 .gal { font-family: 'Manrope', system-ui, sans-serif; background: #F4F5F8; color: #10172A; min-height: 100vh; padding: 56px 0 90px; }
 .gal h1 { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 10px; }
